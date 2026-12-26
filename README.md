@@ -10,7 +10,7 @@
 
 [![版本](https://img.shields.io/badge/v1.0.0-个人深度汉化-ba478b)](https://github.com/AnakinHuang/StarsAboveCNUltra/releases) [![tModLoader](https://img.shields.io/badge/tModLoader-1.4.4-347bba)](https://github.com/tModLoader/tModLoader) [![The Stars Above](https://img.shields.io/badge/The_Stars_Above-v2.2.0.1-6557ba)](https://steamcommunity.com/sharedfiles/filedetails/?id=2563862309)
 
-[下载汉化](https://github.com/AnakinHuang/StarsAboveCNUltra/releases) · [订阅原模组](https://steamcommunity.com/sharedfiles/filedetails/?id=2563862309) · [反馈译文](https://github.com/AnakinHuang/StarsAboveCNUltra/issues) · [English](#english)
+[工坊订阅汉化](https://steamcommunity.com/sharedfiles/filedetails/?id=3863511478) · [手动下载](https://github.com/AnakinHuang/StarsAboveCNUltra/releases) · [订阅原模组](https://steamcommunity.com/sharedfiles/filedetails/?id=2563862309) · [反馈译文](https://github.com/AnakinHuang/StarsAboveCNUltra/issues) · [English](#english)
 
 </div>
 
@@ -43,8 +43,10 @@
 ## 安装与使用
 
 1. 在 tModLoader 1.4.4 中订阅并启用 [The Stars Above](https://steamcommunity.com/sharedfiles/filedetails/?id=2563862309) 及其依赖。当前校对基准为 **v2.2.0.1**。
-2. 从 [Releases](https://github.com/AnakinHuang/StarsAboveCNUltra/releases) 下载 `StarsAboveCNUltra.tmod`。在「管理模组」中打开模组文件夹，把文件放进去。只启用一份星海苍穹汉化。
-3. 启用「星海苍穹 · 个人深度汉化」，重载模组并使用简体中文。翻译标志下应列出 `StarsAbove`。
+2. 选择一种方式安装汉化。已通过工坊订阅的玩家无需再下载本地包。
+   - **Steam 创意工坊**　[订阅星海苍穹 · 个人深度汉化](https://steamcommunity.com/sharedfiles/filedetails/?id=3863511478)，由 Steam 管理更新。
+   - **手动安装**　从 [Releases](https://github.com/AnakinHuang/StarsAboveCNUltra/releases) 下载 `StarsAboveCNUltra.tmod`，放进「管理模组」中打开的模组文件夹。
+3. 只启用一份星海苍穹汉化，重载模组并使用简体中文。将鼠标移到本补丁的翻译标志上，应看到 `StarsAbove`。
 4. 在按键设置中绑定「武器技能」。把鼠标移到支持简述的武器上，按住该键即可切换长短说明。
 
 停用本补丁并重载即可恢复内置译文。联机时仍需按原模组要求安装本体和依赖。补丁不改存档或战斗数值。原作版本变化时，程序内固定文字的补译会自动停用，语言表仍会加载。语音和图片中的文字保持原样。
@@ -61,7 +63,7 @@
 
 **The Stars Above · Unofficial CN Ultra** is a client-side Simplified Chinese localization patch maintained by Anakin. It builds on the bundled Chinese translation of [The Stars Above](https://steamcommunity.com/sharedfiles/filedetails/?id=2563862309) by PaperLuigi and the original team. This release targets v2.2.0.1 on tModLoader 1.4.4.
 
-Enable the original mod and its dependencies, install `StarsAboveCNUltra.tmod` from [Releases](https://github.com/AnakinHuang/StarsAboveCNUltra/releases), select Simplified Chinese and reload. Use only one Chinese translation patch at a time. The patch leaves other languages unchanged.
+Enable the original mod and its dependencies. [Subscribe to the patch on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863511478) or install `StarsAboveCNUltra.tmod` manually from [Releases](https://github.com/AnakinHuang/StarsAboveCNUltra/releases). Choose one method, select Simplified Chinese and reload. Other languages are unchanged.
 
 ## 致谢
 

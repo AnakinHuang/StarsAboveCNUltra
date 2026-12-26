@@ -29,4 +29,9 @@ python -X utf8 tools/audit.py "path\to\StarsAbove.tmod"
 | [icon_small.png](../icon_small.png) | 30 × 30 | 小图标 |
 | [icon_workshop.png](../icon_workshop.png) | 512 × 512 | 创意工坊封面 |
 
-标志由 tModLoader 的翻译模组声明生成。右下角的“中”字属于图像本身。工作目录的 `description_workshop.txt` 用于工坊，`description.txt` 用于游戏内。原模组工坊 ID 是 2563862309，不要将它当作本补丁的 ID。
+标志由 tModLoader 的翻译模组声明生成。右下角的“中”字属于图像本身。工作目录的 `description_workshop.txt` 用于工坊，`description.txt` 用于游戏内。发布更新时请核对条目和内部名。
+
+| 项目 | 内部名 | Steam 创意工坊 |
+| --- | --- | --- |
+| 汉化补丁 | `StarsAboveCNUltra` | [3863511478](https://steamcommunity.com/sharedfiles/filedetails/?id=3863511478) |
+| 原模组 | `StarsAbove` | [2563862309](https://steamcommunity.com/sharedfiles/filedetails/?id=2563862309) |

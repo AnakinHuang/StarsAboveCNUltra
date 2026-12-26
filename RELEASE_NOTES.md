@@ -18,7 +18,7 @@
 ## 安装
 
 1. 启用 [The Stars Above](https://steamcommunity.com/sharedfiles/filedetails/?id=2563862309) 和它的依赖。首版校对基准为 **v2.2.0.1**。
-2. 下载下方的 **StarsAboveCNUltra.tmod**，放进「管理模组」打开的模组文件夹。请勿同时启用其他星海苍穹汉化。
+2. [在 Steam 创意工坊订阅汉化](https://steamcommunity.com/sharedfiles/filedetails/?id=3863511478)，或下载下方的 **StarsAboveCNUltra.tmod** 手动安装到模组文件夹。两种方式选一种，只启用一份星海苍穹汉化。
 3. 启用补丁，设为简体中文，重载模组。悬停在支持简述的武器上时，按住「武器技能」键可切换长短说明。
 
 仅客户端需要安装。原作版本变化时，程序内固定文字的补译会自动停用，语言表仍会加载。
@@ -28,4 +28,4 @@
 [校对记录](https://github.com/AnakinHuang/StarsAboveCNUltra/blob/v1.0.0/docs/QA.md) · [术语表](https://github.com/AnakinHuang/StarsAboveCNUltra/blob/v1.0.0/docs/Glossary.md) · [署名](https://github.com/AnakinHuang/StarsAboveCNUltra/blob/v1.0.0/THIRD_PARTY_NOTICES.md)
 
 **English**
-Unofficial Simplified Chinese localization for The Stars Above v2.2.0.1. Download the client-side `.tmod` below. The original mod and its dependencies are required. Other languages are unchanged.
+Unofficial Simplified Chinese localization for The Stars Above v2.2.0.1. [Subscribe on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863511478) or install the client-side `.tmod` below. The original mod and its dependencies are required. Other languages are unchanged.
