@@ -1,0 +1,27 @@
+[h1]星海苍穹 · 个人深度汉化 The Stars Above · Unofficial CN Ultra[/h1]
+一枚空间光盘，两位星海旅者。她们陪你打完第一只史莱姆，也会在群星深处，等你听完最后一个故事。
+
+这是为 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2563862309]The Stars Above[/url] 制作的非官方简体中文补丁。沿用玩家熟悉的名字，在原有简中基础上补译、校对。
+
+[h2]从第一份精华到最后一段追忆[/h2]
+[list]
+[*]补译终章、安迪尔支线，以及灾厄、法狗和瑟银的联动对白。校正两条旅者路线中错位的台词。
+[*]整理 120 份精华的获取途径和制作用途。找到喜欢的武器，就能按同一个名字去查配方。
+[*]补齐 127 条武器简述。想看触发条件、持续时间和冷却，按住“武器技能”键即可切换长短说明。
+[*]保留原版的技能配色、状态高亮和物品图标，长短说明采用同一套术语。
+[*]校对天体阵列、诅咒、天体新星、棱晶、武器追忆与设置项，补充弹幕名称和地图提示。
+[*]补译原作 v2.2.0.1 中部分单独写在程序里的选项、姓名栏、档案标题和战斗提示。原作版本变化时，这部分会自动停用。
+[/list]
+
+[h2]如何使用[/h2]
+启用星海苍穹及其依赖，再启用本补丁，重载模组并使用简体中文。联机时本补丁仅需在客户端启用。同一时间请只启用一个星海苍穹中文补丁。
+
+当前校对基准为星海苍穹 v2.2.0.1。遇到漏译、错字、说明与实战不符或显示不全，欢迎附上截图、双方版本、所选旅者和触发场景。涉及后期剧情时请先标注剧透。
+
+[url=https://github.com/AnakinHuang/StarsAboveCNUltra]项目主页[/url] · [url=https://github.com/AnakinHuang/StarsAboveCNUltra/issues]反馈译文[/url]
+
+[h2]致谢[/h2]
+原作由 PaperLuigi 和原作团队制作。感谢内置简中译者、灾厄维基汉化组、猫化亚砜，以及原作页面署名的 Soammer（夏沫）、MeireiHakuya（冥岭白夜）、亚砜和 Yukiko（羽曦）。
+这是独立维护的非官方汉化，需另行安装原模组。图标沿用 The Stars Above 的原作图像，右下角加注“中”字以便识别。原图与标识归原作者所有。
+
+Unofficial Simplified Chinese localization for The Stars Above. Requires the original mod. Client only.

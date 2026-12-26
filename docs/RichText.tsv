@@ -1,0 +1,467 @@
+﻿Key	EnglishColors	PreviousColors	FinalColors	ChineseCreditColors	OriginalMissingBefore	ExtraBeforeExcludingCredits	FinalColorCountsByHex	InlineItem	Runtime
+CombatText.Thespian.Happy	1	1	1	0	0	0	FADE5D*1		pass
+CombatText.Thespian.Angry	1	1	1	0	0	0	D83838*1		pass
+CombatText.Thespian.Sad	1	1	1	0	1	1	3888D8*1		pass
+CombatText.Penthesilea.BluePaint	1	1	1	0	0	0	3888D8*1		pass
+CombatText.Penthesilea.RedPaint	1	1	1	0	0	0	D83838*1		pass
+CombatText.Penthesilea.YellowPaint	1	1	1	0	0	0	FADE5D*1		pass
+StellarArray.ArrayPenaltyOvercap	1	1	1	0	0	0	F06746*1		pass
+StellarArray.AspectedDamageType.Melee.Name	1	1	1	0	0	0	FFAB4D*1		pass
+StellarArray.AspectedDamageType.Rogue.Name	1	1	1	0	0	0	707070*1		pass
+StellarArray.AspectedDamageType.Healer.Name	1	1	1	0	0	0	FCEE72*1		pass
+StellarArray.AspectedDamageType.Bard.Name	1	1	1	0	0	0	FD5656*1		pass
+StellarArray.AspectedDamageType.Thrower.Name	1	1	1	0	0	0	83EA53*1		pass
+StellarArray.AspectedDamageType.Magic.Name	1	1	1	0	0	0	EF4DFF*1		pass
+StellarArray.AspectedDamageType.Ranged.Name	1	1	1	0	0	0	4DFF5B*1		pass
+StellarArray.AspectedDamageType.Summon.Name	1	1	1	0	0	0	00CDFF*1		pass
+StellarArray.Abilities.Starshield.Name	2	2	2	0	0	0	C2BDFF*1 FFEED1*1		pass
+StellarArray.Abilities.Starshield.Unlock	1	1	1	0	0	0	9D9D9D*1		pass
+StellarArray.Abilities.ButchersDozen.Name	2	2	2	0	0	0	C2BDFF*1 FFEED1*1		pass
+StellarArray.Abilities.ButchersDozen.Unlock	1	1	1	0	0	0	9D9D9D*1		pass
+StellarArray.Abilities.EvasionMastery.Name	2	2	2	0	0	0	C2BDFF*1 FFEED1*1		pass
+StellarArray.Abilities.EvasionMastery.Unlock	1	1	1	0	0	0	9D9D9D*1		pass
+StellarArray.Abilities.IronWill.Name	2	2	2	0	0	0	C2BDFF*1 FFEED1*1		pass
+StellarArray.Abilities.IronWill.Unlock	1	1	1	0	0	0	9D9D9D*1		pass
+StellarArray.Abilities.UmbralEntropy.Name	2	2	2	0	0	0	C2BDFF*1 FFEED1*1		pass
+StellarArray.Abilities.UmbralEntropy.Unlock	1	1	1	0	0	0	9D9D9D*1		pass
+StellarArray.Abilities.FlashFreeze.Name	2	2	2	0	0	0	C2BDFF*1 FFEED1*1		pass
+StellarArray.Abilities.FlashFreeze.Unlock	1	1	1	0	0	0	9D9D9D*1		pass
+StellarArray.Abilities.MysticForging.Name	2	2	2	0	0	0	C2BDFF*1 FFEED1*1		pass
+StellarArray.Abilities.MysticForging.Unlock	1	1	1	0	0	0	9D9D9D*1		pass
+StellarArray.Abilities.InnerAlchemy.Name	2	2	2	0	0	0	C2BDFF*1 FFEED1*1		pass
+StellarArray.Abilities.InnerAlchemy.Unlock	1	1	1	0	0	0	9D9D9D*1		pass
+StellarArray.Abilities.Hikari.Name	2	2	2	0	0	0	C2BDFF*1 FFEED1*1		pass
+StellarArray.Abilities.Hikari.Unlock	1	1	1	0	0	0	9D9D9D*1		pass
+StellarArray.Abilities.CelestialEvanesence.Name	2	2	2	0	0	0	C2BDFF*1 FFEED1*1		pass
+StellarArray.Abilities.CelestialEvanesence.Unlock	1	1	1	0	0	0	9D9D9D*1		pass
+StellarArray.Abilities.SpectralNail.Name	2	2	2	0	0	0	C2BDFF*1 FFEED1*1		pass
+StellarArray.Abilities.Armsthrift.Name	2	2	2	0	0	0	C2BDFF*1 FFEED1*1		pass
+StellarArray.Abilities.MysticIncision.Name	2	2	2	0	0	0	C2BDFF*1 FFEED1*1		pass
+StellarArray.Abilities.StayTheCourse.Name	2	2	2	0	0	0	C2BDFF*1 FFEED1*1		pass
+StellarArray.Abilities.Catharsis.Name	2	2	2	0	0	0	C2BDFF*1 FFEED1*1		pass
+StellarArray.Abilities.FabledFashion.Name	2	2	2	0	0	0	C2BDFF*1 FFEED1*1		pass
+StellarArray.Abilities.KineticConversion.Name	2	2	2	0	0	0	C2BDFF*1 FFEED1*1		pass
+StellarArray.Abilities.KiTwinburst.Name	2	2	2	0	0	0	C2BDFF*1 FFEED1*1		pass
+StellarArray.Abilities.ArborealEchoes.Name	2	2	2	0	0	0	C2BDFF*1 FFEED1*1		pass
+StellarArray.Abilities.SwiftstrikeTheory.Name	2	2	2	0	0	0	C2BDFF*1 FFEED1*1		pass
+StellarArray.Abilities.InevitableEnd.Name	2	2	2	0	0	0	C2BDFF*1 FFEED1*1		pass
+StellarArray.Abilities.LavenderRefrain.Name	2	2	2	0	0	0	C2BDFF*1 FFEED1*1		pass
+StellarArray.Abilities.HealthyConfidence.Name	2	2	2	0	0	0	9C4FFF*1 FFD792*1		pass
+StellarArray.Abilities.HealthyConfidence.Unlock	1	1	1	0	0	0	9D9D9D*1		pass
+StellarArray.Abilities.InfernalEnd.Name	2	2	2	0	0	0	9C4FFF*1 FFD792*1		pass
+StellarArray.Abilities.InfernalEnd.Unlock	1	1	1	0	0	0	9D9D9D*1		pass
+StellarArray.Abilities.AvatarOfLight.Name	2	2	2	0	0	0	9C4FFF*1 FFD792*1		pass
+StellarArray.Abilities.AvatarOfLight.Unlock	1	1	1	0	0	0	9D9D9D*1		pass
+StellarArray.Abilities.AstralMantle.Name	2	2	2	0	0	0	9C4FFF*1 FFD792*1		pass
+StellarArray.Abilities.AstralMantle.Unlock	1	1	1	0	0	0	9D9D9D*1		pass
+StellarArray.Abilities.Afterburner.Name	2	2	2	0	0	0	9C4FFF*1 FFD792*1		pass
+StellarArray.Abilities.Afterburner.Unlock	1	1	1	0	0	0	9D9D9D*1		pass
+StellarArray.Abilities.SpatialStratagem.Name	2	2	2	0	0	0	9C4FFF*1 FFD792*1		pass
+StellarArray.Abilities.SpatialStratagem.Unlock	1	1	1	0	0	0	9D9D9D*1		pass
+StellarArray.Abilities.WeaknessExploit.Name	2	2	2	0	0	0	9C4FFF*1 FFD792*1		pass
+StellarArray.Abilities.WeaknessExploit.Unlock	1	1	1	0	0	0	9D9D9D*1		pass
+StellarArray.Abilities.Aprismatism.Name	2	2	2	0	0	0	9C4FFF*1 FFD792*1		pass
+StellarArray.Abilities.Aprismatism.Unlock	1	1	1	0	0	0	9D9D9D*1		pass
+StellarArray.Abilities.UnbridledRadiance.Name	2	2	2	0	0	0	D82BFF*1 FFC258*1		pass
+StellarArray.Abilities.UnbridledRadiance.Unlock	1	1	1	0	0	0	9D9D9D*1		pass
+StellarArray.Abilities.BetweenTheBoundary.Name	2	2	2	0	0	0	D82BFF*1 FFC258*1		pass
+StellarArray.Abilities.BetweenTheBoundary.Unlock	1	1	1	0	0	0	9D9D9D*1		pass
+StellarArray.Abilities.CyclicHunter.Name	2	2	2	0	0	0	C2BDFF*1 FFEED1*1		pass
+StellarArray.Abilities.CyclicHunter.Unlock	1	1	1	0	0	0	9D9D9D*1		pass
+StellarArray.Abilities.LivingDead.Name	2	2	2	0	0	0	C2BDFF*1 FFEED1*1		pass
+StellarArray.Abilities.LivingDead.Unlock	1	1	1	0	0	0	9D9D9D*1		pass
+StellarArray.Abilities.BeyondInfinity.Name	2	2	2	0	0	0	D82BFF*1 FFC258*1		pass
+StellarArray.Abilities.BeyondInfinity.Unlock	1	1	1	0	0	0	9D9D9D*1		pass
+StellarArray.Abilities.KeyOfChronology.Name	2	2	2	0	0	0	D82BFF*1 FFC258*1		pass
+StellarArray.Abilities.KeyOfChronology.Unlock	1	1	1	0	0	0	9D9D9D*1		pass
+StellarArray.Banes.Apathy.Name	2	2	2	0	0	0	FF9999*1 FFB3B3*1		pass
+StellarArray.Banes.CursedMind.Name	2	2	2	0	0	0	FF9999*1 FFB3B3*1		pass
+StellarArray.Banes.AchillesHeel.Name	2	2	2	0	0	0	FF9999*1 FFB3B3*1		pass
+StellarArray.Banes.MiredFighter.Name	2	2	2	0	0	0	FF9999*1 FFB3B3*1		pass
+StellarArray.Banes.Cowardice.Name	2	2	2	0	0	0	FF9999*1 FFB3B3*1		pass
+StellarArray.Banes.AMomentsLife.Name	2	2	2	0	0	0	FF9999*1 FFB3B3*1		pass
+StellarArray.Banes.Stamina.Name	2	2	2	0	0	0	EE6868*1 FF8585*1		pass
+StellarArray.Banes.Superimposition.Name	2	2	2	0	0	0	EE6868*1 FF8585*1		pass
+StellarArray.Banes.Overconsumption.Name	2	2	2	0	0	0	EE6868*1 FF8585*1		pass
+StellarArray.Banes.Daredevil.Name	2	2	2	0	0	0	EE6868*1 FF8585*1		pass
+StellarArray.Banes.HeroBane.Name	2	2	2	0	0	0	D44848*1 EB5252*1		pass
+StellarArray.Banes.CrumblingConstitution.Name	2	2	2	0	0	0	D44848*1 EB5252*1		pass
+StarfarerMenuDialogue.StarfarerSelection.Warning	1	1	1	0	0	0	E36666*1		pass
+StarfarerMenuDialogue.StarfarerSelection.Asphodene.1	2	2	2	0	0	0	6ECDFA*1 FAC16E*1		pass
+StarfarerMenuDialogue.StarfarerSelection.Eridani.1	2	2	2	0	0	0	D06EFA*1 FAC16E*1		pass
+StellarNova.StellarNovaInfo.PrototokiaAster.AbilitySubName	1	1	1	0	0	0	C2BDFF*1		pass
+StellarNova.StellarNovaInfo.ArsLaevateinn.AbilitySubName	1	1	1	0	0	0	F19559*1		pass
+StellarNova.StellarNovaInfo.KiwamiRyuken.AbilitySubName	1	1	1	0	0	0	36BDEC*1		pass
+StellarNova.StellarNovaInfo.GardenOfAvalon.AbilitySubName	1	1	1	0	0	0	ECB3FC*1		pass
+StellarNova.StellarNovaInfo.EdinGenesisQuasar.AbilitySubName	1	1	1	0	0	0	00FF93*1		pass
+StellarNova.StellarNovaInfo.UnlimitedBladeWorks.AbilitySubName	1	1	1	0	0	0	FC643B*1		pass
+StellarNova.StellarNovaInfo.GuardiansLight.AbilitySubName	1	1	1	0	0	0	C0EEFF*1		pass
+StellarNova.StellarNovaInfo.FireflyTypeIV.AbilitySubName	1	1	1	0	0	0	9EF78A*1		pass
+StellarNova.StellarNovaInfo.OriginInfinity.AbilitySubName	1	1	1	0	0	0	D0AAFA*1		pass
+StellarNova.StellarNovaInfo.ThirteenthArcana.AbilitySubName	1	1	1	0	0	0	5E7FBF*1		pass
+StellarNova.StellarNovaInfo.LamentMournDespair.AbilitySubName	1	1	1	0	0	0	D650FF*1		pass
+Common.Credits	26	26	26	0	0	0	DADADA*11 F19559*3 FFF6CD*12		pass
+Common.NeopursuantSetBonusFullMetalArcanist	1	1	1	0	0	0	F19559*1		pass
+Common.NeopursuantSetBonusBackupBattery	1	1	1	0	0	0	F19559*1		pass
+Common.NeopursuantSetBonusCataphractArms	1	1	1	0	0	0	F19559*1		pass
+Common.NeopursuantSetBonusInfiltrator	1	1	1	0	0	0	F19559*1		pass
+Common.NeopursuantSetBonusViralUpload	1	1	1	0	0	0	F19559*1		pass
+Common.NeopursuantSetBonusEnviroSavant	1	1	1	0	0	0	F19559*1		pass
+Common.HardlightMonitor	3	3	3	0	0	0	DAEFDA*1 F19559*2		pass
+Items.AegisDriver.Tooltip	4	0	4	0	4	0	FF5858*4		pass
+Items.AncientBook.Tooltip	13	10	13	0	4	1	5652E7*3 AC49F5*3 B875F0*4 E752B3*3		pass
+Items.Apalistik.Tooltip	6	5	6	0	1	0	4776A7*2 4A91FF*4		pass
+Items.ApalistikUpgraded.Tooltip	8	6	8	0	2	0	00FFC1*2 4776A7*2 4A91FF*4		pass
+Items.ArachnidNeedlepoint.Tooltip	10	2	10	0	8	0	3A8BF3*2 83CAEB*8		pass
+Items.ArchitectLuminance.Tooltip	10	10	10	0	0	0	00CDFF*1 4DFF5B*1 6EF367*2 70D38B*2 EF4DFF*1 F592BF*2 FFAB4D*1		pass
+Items.ArchitectLuminance.ShortTooltip	2	2	2	0	0	0	F592BF*2		pass
+Items.AshenAmbition.Tooltip	8	7	8	0	1	0	812ABA*4 926AD9*3 FF7EF3*1		pass
+Items.BloodBlade.Tooltip	6	2	6	0	4	0	A20000*2 FF1B00*4		pass
+Items.BurningDesire.Tooltip	12	8	12	0	4	0	DA9090*1 DC0000*2 FF3E00*6 FFC84A*3		pass
+Items.CaesuraOfDespair.Tooltip	8	5	8	0	3	0	D36F6F*2 D36F9C*2 D7367F*2 E03166*2		pass
+Items.CarianDarkMoon.Tooltip	3	2	3	0	1	0	92D7FF*3		pass
+Items.ClaimhSolais.Tooltip	9	6	9	0	3	0	F1AF42*5 F35B43*4		pass
+Items.CosmicDestroyer.Tooltip	9	5	9	0	4	0	00B7FF*2 A56363*1 CF1E1E*2 F592BF*1 FE3727*3		pass
+Items.CosmicDestroyer.ShortTooltip	1	1	1	0	0	0	F592BF*1		pass
+Items.CatalystMemory.Tooltip	17	9	17	0	8	0	484CCA*2 7B48CA*9 8AC1F1*1 EAC0ED*1 F581FE*2 FF61CA*2		pass
+Items.CatalystMemory.ShortTooltip	1	1	1	0	0	0	8AC1F1*1		pass
+Items.BlackSilenceWeapon.Tooltip	15	15	15	0	5	5	323232*3 525252*2 6C6C6C*9 8AC1F1*1		pass
+Items.BlackSilenceWeapon.ShortTooltip	1	1	1	0	0	0	8AC1F1*1		pass
+Items.CrimsonOutbreak.Tooltip	4	2	4	0	2	0	C70039*4		pass
+Items.CrimsonSakuraAlpha.Tooltip	20	6	20	0	14	0	8FBFFC*2 A7A7A7*2 B08FFC*4 F04040*8 FC8F8F*2 FCF08F*2		pass
+Items.DerFreischutz.Tooltip	1	1	1	0	0	0	8AC1F1*1		pass
+Items.DerFreischutz.ShortTooltip	1	1	1	0	0	0	8AC1F1*1		pass
+Items.Drachenlance.Tooltip	7	5	7	0	2	0	6090EC*4 EC6060*3		pass
+Items.DreadnoughtChemtank.Tooltip	7	4	7	0	3	0	28A223*2 5ADC54*3 5CB068*2		pass
+Items.EternalStar.Tooltip	18	2	18	0	16	0	59CFFF*1 59FF68*1 59FFCD*3 C2A4AA*4 FF5959*1 FF59CD*1 FF6988*3 FFB47A*3 FFDC59*1		pass
+Items.EverlastingPickaxe.Tooltip	9	3	9	0	8	2	82D1D5*8 8AC1F1*1		pass
+Items.EverlastingPickaxe.ShortTooltip	1	1	1	0	0	0	8AC1F1*1		pass
+Items.ForceOfNature.Tooltip	2	2	2	0	0	0	EE582F*2		pass
+Items.Genocide.Tooltip	4	1	4	0	3	0	4BF0DE*4		pass
+Items.Hawkmoon.Tooltip	3	2	3	0	1	0	0059FF*2 F592BF*1		pass
+Items.Hawkmoon.ShortTooltip	1	1	1	0	0	0	F592BF*1		pass
+Items.HollowheartAlbion.Tooltip	8	4	8	0	4	0	6AD6AF*4 D66AAB*4		pass
+Items.Hullwrought.Tooltip	5	4	5	0	1	0	00CDFF*2 F7D76A*1 FF7C00*2		pass
+Items.Hullwrought.ShortTooltip	1	1	1	0	0	0	F7D76A*1		pass
+Items.HullwroughtMKII.Tooltip	8	6	8	0	2	0	00CDFF*2 BE5CC8*3 F7D76A*1 FF7C00*2		pass
+Items.HullwroughtMKII.ShortTooltip	1	1	1	0	0	0	F7D76A*1		pass
+Items.HunterSymphony.Tooltip	9	9	9	0	0	0	49C0F0*1 49F059*1 72D16A*3 941818*2 AC49F0*1 F04949*1		pass
+Items.IgnitionAstra.Tooltip	6	4	6	0	2	0	5DC2E3*3 B03FED*3		pass
+Items.InugamiRipsaw.Tooltip	1	1	1	0	0	0	B03FED*1		pass
+Items.IzanagiEdge.Tooltip	3	1	3	0	2	0	66B2D1*3		pass
+Items.KazimierzSeraphim.Tooltip	6	4	6	0	2	0	F1AF42*4 FF8B00*2		pass
+Items.BrilliantSpectrum.Tooltip	10	9	10	0	1	0	33FF93*3 39EEB5*5 8AC1F1*1 B77CEC*1		pass
+Items.BrilliantSpectrum.ShortTooltip	1	1	1	0	0	0	8AC1F1*1		pass
+Items.Kifrosse.Tooltip	18	12	18	0	7	1	0464A7*3 129BE4*3 12DAE4*3 7AE1CE*5 88CEFF*3 B8F7FC*1		pass
+Items.KroniicAccelerator.Tooltip	15	7	15	0	8	0	0C65A7*3 6764F9*6 97BCBB*4 EFCE38*2		pass
+Items.LiberationBlazing.Tooltip	8	6	8	0	2	0	AD2500*3 FF2B2B*5		pass
+Items.LightUnrelenting.Tooltip	2	1	2	0	1	0	F1AF42*2		pass
+Items.LuminaryWand.Tooltip	15	12	15	0	3	0	3596EC*1 35EC43*1 71F1CA*3 9E35EC*1 E45555*1 E4559E*3 E4CE55*1 EC8B35*1 F1D671*3		pass
+Items.MementoMuse.Tooltip	4	3	4	0	1	0	D8305F*1 FF749B*3		pass
+Items.Mercy.Tooltip	5	4	5	0	1	0	DC3961*3 FF3200*2		pass
+Items.MiserysCompany.Tooltip	6	3	6	0	3	0	3FCCCE*2 CE3FAD*2 CE4A3F*2		pass
+Items.MorningStar.Tooltip	8	5	8	0	3	0	3E7299*1 8EE7E4*1 B4E93A*1 CBA09A*4 F3E63E*1		pass
+Items.Naganadel.Tooltip	5	5	5	0	0	0	54AFDF*1 54DF80*1 BDD5B5*1 C654DF*1 DF8454*1		pass
+Items.NeoDealmaker.Tooltip	5	3	5	0	2	0	F7D76A*1 FBD63E*4		pass
+Items.NeoDealmaker.ShortTooltip	1	1	1	0	0	0	F7D76A*1		pass
+Items.Ozma.Tooltip	17	7	17	0	10	0	33AAE6*3 6A6A6A*2 AD0000*3 B98080*3 CF2D2D*3 E2BC3D*3		pass
+Items.PenthesileaMuse.Tooltip	13	1	13	0	12	0	3596EC*1 35EC43*1 889FCA*4 9E35EC*1 E45555*1 E4CE55*1 E83D71*3 EC8B35*1		pass
+Items.ElCapitansHardware.Tooltip	8	0	8	0	8	0	96BB7F*5 F9CF49*3		pass
+Items.PhantomInTheMirror.Tooltip	10	2	10	0	8	0	67B6D3*7 AC5454*3		pass
+Items.PleniluneGaze.Tooltip	5	4	5	0	1	0	7ED0EA*2 8AE6EA*2 F7D76A*1		pass
+Items.PleniluneGaze.ShortTooltip	1	1	1	0	0	0	F7D76A*1		pass
+Items.RedMage.Tooltip	35	21	35	0	14	0	4E01FF*8 C36BD5*3 FF1515*12 FF74EC*4 FFE7BA*8		pass
+Items.RexLapis.Tooltip	7	5	7	0	2	0	CB8952*4 F1D078*2 F8D496*1		pass
+Items.RupturedHeaven.Tooltip	3	3	3	0	0	0	8EE7E4*1 B4E93A*1 F3E63E*1		pass
+Items.SakuraVengeance.Tooltip	14	6	14	0	8	0	55B168*1 8AD8E6*1 B0BEB3*1 B9384E*1 CE8EBD*3 DF2AAE*3 FF71D8*4		pass
+Items.ShadowlessCerulean.Tooltip	13	5	13	0	8	0	007BEE*4 3CC7FF*4 9E7F90*2 EE007E*3		pass
+Items.Skofnung.Tooltip	5	4	5	0	1	0	395A37*3 7E2626*2		pass
+Items.SkyStrikerArms.Tooltip	7	7	7	0	0	0	56D1EC*1 66EC56*1 90B1BE*2 EC5656*1 ECCA56*1 F592BF*1		pass
+Items.SkyStrikerArms.ShortTooltip	1	1	1	0	0	0	F592BF*1		pass
+Items.SparkblossomBeacon.Tooltip	5	0	5	0	5	0	49EAFA*5		pass
+Items.StygianNymph.Tooltip	16	7	16	0	9	0	8BD1D1*5 B60000*4 C7FFFA*6 F7D76A*1		pass
+Items.StygianNymph.ShortTooltip	1	1	1	0	0	0	F7D76A*1		pass
+Items.Suistrume.Tooltip	13	3	13	0	10	0	40B9FF*8 C2F4FF*5		pass
+Items.Tartaglia.Tooltip	7	4	7	0	3	0	2361C1*2 25ACF0*2 4A91FF*2 F7D76A*1		pass
+Items.Tartaglia.ShortTooltip	1	1	1	0	0	0	F7D76A*1		pass
+Items.TheOnlyThingIKnowForReal.Tooltip	13	13	13	0	0	0	8AC1F1*1 8D0404*3 B96B6B*3 EC2B65*3 F7D76A*1 FF7B7B*2		pass
+Items.TheOnlyThingIKnowForReal.ShortTooltip	2	2	2	0	0	0	8AC1F1*1 F7D76A*1		pass
+Items.TwinStars.Tooltip	1	1	1	0	0	0	47D9E7*1		pass
+Items.UltimaThule.Tooltip	16	10	16	0	6	0	145BFF*2 14E6FF*3 14FFB1*3 8AC1F1*1 EBDD8D*2 F7D76A*1 FF14A6*2 FF9F14*2		pass
+Items.UltimaThule.ShortTooltip	2	2	2	0	0	0	8AC1F1*1 F7D76A*1		pass
+Items.Unforgotten.Tooltip	14	7	14	0	7	0	8E60D1*7 C2E6C1*3 F10079*3 F7D76A*1		pass
+Items.Unforgotten.ShortTooltip	1	1	1	0	0	0	F7D76A*1		pass
+Items.VenerationOfButterflies.Tooltip	4	4	4	0	0	0	9B88D7*2 F59EEF*2		pass
+Items.VermillionDaemon.Tooltip	13	6	13	0	7	0	B81E1E*3 C80000*2 F13791*4 F48080*4		pass
+Items.VirtuesEdge.Tooltip	11	4	11	0	7	0	495DEC*3 49C7EC*1 4C3BB6*6 6C38E3*1		pass
+Items.VisionOfEuthymia.Tooltip	10	10	10	0	0	0	8A71D6*5 C341E9*5		pass
+Items.Xenoblade.Tooltip	14	2	14	0	12	0	40EF28*2 52BEF3*2 9923CD*2 C80000*3 E35D5D*2 E3D55D*2 F7D76A*1		pass
+Items.Xenoblade.ShortTooltip	1	1	1	0	0	0	F7D76A*1		pass
+Items.YunlaiStiletto.Tooltip	9	7	9	0	2	0	B703FF*4 CB8EE3*5		pass
+Items.AdornmentOfTheChaoticGod.Tooltip	8	7	8	0	1	0	00D8AE*1 2AFBA9*1 6DE552*3 B700D8*1 CAF5C1*2		pass
+Items.AgnianFarewell.Tooltip	6	3	6	0	3	0	FC6969*2 FFE86A*4		pass
+Items.Chronoclock.Tooltip	12	8	12	0	4	0	52BFDF*7 9FD9EB*2 E8579B*1 EB9FDA*2		pass
+Items.GoldenKatana.Tooltip	9	6	9	0	3	0	8AC1F1*1 F7D76A*6 FF4DF4*2		pass
+Items.GoldenKatana.ShortTooltip	2	2	2	0	0	0	8AC1F1*1 F7D76A*1		pass
+Items.IrminsulDream.Tooltip	9	5	9	0	4	0	2EB24A*4 6CDA61*2 94EF58*3		pass
+Items.KevesiFarewell.Tooltip	6	3	6	0	3	0	69B5FC*4 FC6969*2		pass
+Items.KissOfDeath.Tooltip	14	7	14	0	7	0	CF1826*3 CF3C32*2 EB936A*4 F3CE36*3 F54F0C*2		pass
+Items.LevinstormAxe.Tooltip	9	6	9	0	5	2	EF4DFF*1 F592BF*2 FDD059*5 FFAB4D*1		pass
+Items.LevinstormAxe.ShortTooltip	2	2	2	0	0	0	F592BF*2		pass
+Items.ManiacalJustice.Tooltip	17	5	17	0	12	0	C91515*3 DA11B5*1 F4296D*3 FC578E*10		pass
+Items.Manifestation.Tooltip	21	14	21	0	7	0	8AC1F1*1 AE0000*6 D53B3B*8 FF0046*6		pass
+Items.Manifestation.ShortTooltip	1	1	1	0	0	0	8AC1F1*1		pass
+Items.Nanomachina.Tooltip	8	2	8	0	6	0	A00F0F*3 FF0046*5		pass
+Items.PodZero42.Tooltip	5	1	5	0	4	0	E3DABA*1 E9C64A*2 EBD484*2		pass
+Items.SaltwaterScourge.Tooltip	7	4	7	0	3	0	BB3B27*4 E18121*3		pass
+Items.SanguineDespair.Tooltip	5	3	5	0	2	0	DA0300*4 EA6B69*1		pass
+Items.SoulReaver.Tooltip	11	6	11	0	5	0	8148C4*2 8361FF*6 966CA0*2 F7D76A*1		pass
+Items.SoulReaver.ShortTooltip	1	1	1	0	0	0	F7D76A*1		pass
+Items.SunsetOfTheSunGod.Tooltip	10	6	10	0	4	0	00CDFF*1 4DFF5B*1 EF4DFF*1 F592BF*3 FFAB4D*1 FFC500*3		pass
+Items.SunsetOfTheSunGod.ShortTooltip	3	3	3	0	0	0	F592BF*3		pass
+Items.SupremeAuthority.Tooltip	21	14	21	0	7	0	5E5050*1 7A17C8*4 903F3F*2 BE60E7*2 C100FF*2 DE8A2A*6 F1D761*4		pass
+Items.Umbra.Tooltip	18	9	18	0	9	0	4A91FF*4 A75BD9*9 AF32CF*5		pass
+Items.BuryTheLight.Tooltip	16	16	16	0	0	0	16DBF3*7 654D9C*2 88F2FF*2 8AC1F1*1 902FEC*4		pass
+Items.BuryTheLight.ShortTooltip	1	1	1	0	0	0	8AC1F1*1		pass
+Items.DreamersInkwell.Tooltip	14	2	14	0	12	0	9CD4FD*1 A75BD9*5 C4FD9C*1 E89CFD*5 FD9C9C*1 FDE39C*1		pass
+Items.ShockAndAwe.Tooltip	4	3	4	0	1	0	83D26E*2 E74336*2		pass
+Items.TrickspinTwoStep.Tooltip	6	5	6	0	1	0	B9F1FA*2 E03838*1 E08738*3		pass
+Items.GossamerNeedle.Tooltip	3	2	3	0	1	0	B9F1FA*2 F592BF*1		pass
+Items.GossamerNeedle.ShortTooltip	1	1	1	0	0	0	F592BF*1		pass
+Items.DraggedBelow.Tooltip	20	14	20	0	6	0	73C84E*3 7444FF*3 7A1AE7*7 9036F5*2 B1296D*1 C84EB6*1 CD1717*1 E71A1A*2		pass
+Items.GundbitStaves.Tooltip	7	4	7	0	3	0	3899E1*2 B6E3F5*5		pass
+Items.DragaliaFound.Tooltip	16	8	16	0	8	0	78F178*6 9AFE35*5 CAFF93*1 CCEDAA*3 FFF593*1		pass
+Items.Wavedancer.Tooltip	3	3	3	0	0	0	4A91FF*3		pass
+Items.RebellionBloodArthur.Tooltip	7	6	7	0	1	0	8D0404*2 D81919*3 EC2B65*2		pass
+Items.SoliloquyOfSovereignSeas.Tooltip	13	8	13	0	5	0	5BBFE8*6 6C5BE8*2 8AC1F1*1 A9D5F0*2 F0DFA9*2		pass
+Items.SoliloquyOfSovereignSeas.ShortTooltip	1	1	1	0	0	0	8AC1F1*1		pass
+Items.DevotedHavoc.Tooltip	3	3	3	0	0	0	91CED3*1 FF5740*1 FFB969*1		pass
+Items.TwoCrownBow.Tooltip	14	8	14	0	6	0	8E4DEC*2 B6FADC*2 C39AFE*2 E94DEC*7 F3ADF4*1		pass
+Items.OrbitalExpresswayPlush.Tooltip	1	1	1	0	0	0	F592BF*1		pass
+Items.OrbitalExpresswayPlush.ShortTooltip	1	1	1	0	0	0	F592BF*1		pass
+Items.CandiedSugarball.Tooltip	9	8	9	0	1	0	4A91FF*3 B2F5FE*1 C4FEB2*1 FAD1FE*3 FEB2D8*1		pass
+Items.StarphoenixFunnel.Tooltip	13	9	13	0	4	0	F28C60*3 F8FF8B*5 FF5D93*5		pass
+Items.LegendaryShield.Tooltip	2	2	2	0	0	0	CAF795*2		pass
+Items.StringOfCurses.Tooltip	6	4	6	0	2	0	62C29B*3 8662C2*3		pass
+Items.CloakOfAnArbiter.Tooltip	23	15	23	0	8	0	9C936F*9 EEC152*2 F9C9AB*3 FAE88E*4 FFC558*5		pass
+Items.ParadiseLost.Tooltip	26	7	26	0	19	0	8AC1F1*1 D18888*1 E2DEB5*4 EA1212*2 EC9797*6 F7D76A*3 FFD23B*9		pass
+Items.ParadiseLost.ShortTooltip	1	1	1	0	0	0	8AC1F1*1		pass
+Items.InheritedCaseM4A1.Tooltip	13	9	13	0	4	0	81C671*1 C6F1AE*3 DA46F5*1 F195F7*1 F54646*1 F5F546*1 F7D76A*5		pass
+Items.InheritedCaseM4A1.ShortTooltip	1	1	1	0	0	0	F7D76A*1		pass
+Items.DreadmotherDarkIdol.Tooltip	15	13	15	0	4	2	00CDFF*1 4DFF5B*1 B040D9*2 B66FD0*2 D1AADF*2 EF4DFF*1 F2CDFF*1 F592BF*3 F7D76A*1 FFAB4D*1		pass
+Items.DreadmotherDarkIdol.ShortTooltip	3	3	3	0	0	0	F592BF*3		pass
+Items.Wolvesbane.Tooltip	9	5	9	0	5	1	74EEFF*1 D70300*3 F58668*4 F592BF*1		pass
+Items.Wolvesbane.ShortTooltip	1	1	1	0	0	0	F592BF*1		pass
+Items.WolvesbaneRearmed.Tooltip	8	5	8	0	4	1	74EEFF*1 D70300*2 F58668*4 F592BF*1		pass
+Items.WolvesbaneRearmed.ShortTooltip	1	1	1	0	0	0	F592BF*1		pass
+Items.WolvesbaneAwakened.Tooltip	8	3	8	0	5	0	B00200*2 F58668*5 F592BF*1		pass
+Items.WolvesbaneAwakened.ShortTooltip	1	1	1	0	0	0	F592BF*1		pass
+Items.Phasmasaber.Tooltip	19	14	19	0	9	4	3076EA*3 4DFF5B*2 6A6EFF*2 AAD7EE*6 F592BF*4 FFAB4D*2		pass
+Items.Phasmasaber.ShortTooltip	2	2	2	0	0	0	F592BF*2		pass
+Items.QuisUtDeus.Tooltip	4	4	4	0	0	0	FCD4FF*2 FF65BB*2		pass
+Items.AlienCoral.Tooltip	2	2	2	0	0	0	2DD2FE*1 ADEEFF*1		pass
+Items.CrystallizedAbsence.Tooltip	2	2	2	0	0	0	2DD2FE*1 ADEEFF*1		pass
+Items.AegisOfHopesLegacy.Tooltip	7	7	7	0	0	0	87E3DE*1 8BB9F8*1 F94135*1 FFCA5A*4		pass
+Items.RenegadeTechnomancerSynthweave.Tooltip.Asphodene	8	7	8	0	1	0	9DFCFF*1 AA2192*2 B195AC*1 E57CD3*2 FF3B91*1 FFA700*1		pass
+Items.RenegadeTechnomancerSynthweave.Tooltip.Eridani	8	6	8	0	2	0	83A3DB*1 8EEF69*1 BB83FF*1 F3EF67*4 FFA700*1		pass
+Items.CelestialPrincessGenesis.Tooltip	4	4	4	0	0	0	3068FF*1 30D6FF*1 A55396*1 FF30AD*1		pass
+Items.FaerieVoyagerAttire.Tooltip	6	6	6	0	0	0	73E096*1 A176F1*1 A185AD*1 E1A8F3*2 E69DE9*1		pass
+Items.FamiliarLookingAttire.Tooltip	1	1	1	0	0	0	C0C0C0*1		pass
+Items.StellarCasualAttire.Tooltip	1	1	1	0	0	0	C0C0C0*1		pass
+Items.AncientShard.Tooltip	1	1	1	0	0	0	F1AF42*1		pass
+Items.Bifrost.Tooltip	2	1	2	0	1	0	D32C2C*1 EFB43E*1		pass
+Items.BladeOrb.Tooltip	1	1	1	0	0	0	F1AF42*1		pass
+Items.BlueOrb.Tooltip	1	1	1	0	0	0	F1AF42*1		pass
+Items.DebugCompass.Tooltip	1	1	1	0	0	0	F1AF42*1		pass
+Items.DemonicCrux.Tooltip	1	0	1	0	1	0	F1AF42*1		pass
+Items.AmethystFragment.Tooltip	1	1	1	0	0	0	F1AF42*1		pass
+Items.CeruleanFragment.Tooltip	1	1	1	0	0	0	F1AF42*1		pass
+Items.CitrineFragment.Tooltip	1	1	1	0	0	0	F1AF42*1		pass
+Items.MalachiteFragment.Tooltip	1	1	1	0	0	0	F1AF42*1		pass
+Items.VermillionFragment.Tooltip	1	1	1	0	0	0	F1AF42*1		pass
+Items.MnemonicSigil.Tooltip	3	3	3	0	0	0	7FC1EF*2 F1AF42*1		pass
+Items.ProgenitorWish.Tooltip	1	0	1	0	1	0	F1AF42*1		pass
+Items.RedOrb.Tooltip	1	1	1	0	0	0	F1AF42*1		pass
+Items.ShatteredDisk.Tooltip	1	0	1	0	1	0	F1AF42*1		pass
+Items.SpatialDisk.Tooltip	11	14	14	3	0	0	3599EC*1 9FEE5E*1 EC356F*3 F1AF42*4 F1AFFF*2		pass
+Items.StarBitBlue.Tooltip	1	1	1	0	0	0	F1AF42*1		pass
+Items.StarBitGreen.Tooltip	1	1	1	0	0	0	F1AF42*1		pass
+Items.StarBitOrange.Tooltip	1	1	1	0	0	0	F1AF42*1		pass
+Items.StarBitPurple.Tooltip	1	1	1	0	0	0	F1AF42*1		pass
+Items.StarBitRed.Tooltip	1	1	1	0	0	0	F1AF42*1		pass
+Items.StarBitYellow.Tooltip	1	1	1	0	0	0	F1AF42*1		pass
+Items.Starlight.Tooltip	1	0	1	0	1	0	F1AF42*1		pass
+Items.StrayMana.Tooltip	1	1	1	0	0	0	F1AF42*1		pass
+Items.UnsulliedCanvas.Tooltip	1	1	1	0	0	0	F1AF42*1		pass
+Items.YellowOrb.Tooltip	1	1	1	0	0	0	F1AF42*1		pass
+Items.StarfarerEssence.Tooltip	1	1	1	0	0	0	F1AF42*1		pass
+Items.AegisOfHopesLegacyPrecursor.Tooltip	1	1	1	0	0	0	956BE3*1		pass
+Items.CelestialPrincessGenesisPrecursor.Tooltip	1	1	1	0	0	0	956BE3*1		pass
+Items.FaerieVoyagerAttirePrecursor.Tooltip	1	1	1	0	0	0	956BE3*1		pass
+Items.SweetberryBranch.Tooltip	0	0	0	0	0	0		1274	pass
+Items.AlchemicPrism.Tooltip	5	5	5	0	0	0	83FF4D*2 C2BDFF*1 FF4D4D*2		pass
+Items.ApocryphicPrism.Tooltip	5	5	5	0	0	0	83FF4D*2 C2BDFF*1 FF4D4D*2		pass
+Items.BurnishedPrism.Tooltip	2	2	2	0	0	0	9C3B3B*1 FF5934*1		pass
+Items.CalamitousPrism.Tooltip	1	1	1	0	0	0	FF8C6D*1		pass
+Items.CastellicPrism.Tooltip	5	5	5	0	0	0	83FF4D*1 B6B6B6*1 C2BDFF*1 FF4D4D*2		pass
+Items.CrystallinePrism.Tooltip	5	5	5	0	0	0	83FF4D*1 B6B6B6*1 C2BDFF*1 FF4D4D*2		pass
+Items.EmpressPrism.Tooltip	2	2	2	0	0	0	E516A0*1 FF5934*1		pass
+Items.EverflamePrism.Tooltip	5	5	5	0	0	0	83FF4D*3 C2BDFF*1 FF4D4D*1		pass
+Items.LightswornPrism.Tooltip	2	2	2	0	0	0	FF5934*1 FFCF4F*1		pass
+Items.LihzahrdPrism.Tooltip	2	2	2	0	0	0	EE8D31*1 FF5934*1		pass
+Items.LucentPrism.Tooltip	5	5	5	0	0	0	83FF4D*2 B6B6B6*1 C2BDFF*1 FF4D4D*1		pass
+Items.LuminitePrism.Tooltip	2	2	2	0	0	0	6DE169*1 FF5934*1		pass
+Items.MechanicalPrism.Tooltip	2	2	2	0	0	0	DAB6B6*1 FF5934*1		pass
+Items.OvergrownPrism.Tooltip	2	2	2	0	0	0	48BD2E*1 FF5934*1		pass
+Items.PaintedPrism.Tooltip	2	2	2	0	0	0	71F647*1 FF5934*1		pass
+Items.PhylacticPrism.Tooltip	5	5	5	0	0	0	83FF4D*1 B6B6B6*1 C2BDFF*1 FF4D4D*2		pass
+Items.PrismOfTheCosmicPhoenix.Tooltip	5	5	5	0	0	0	6D3CB0*1 796B8C*1 C05CC8*1 C77878*1 FF4F9F*1		pass
+Items.PrismOfTheRuinedKing.Tooltip	5	3	5	0	2	0	527060*1 6ECBA5*1 9AC89F*1 C77878*1 FF4F9F*1		pass
+Items.RadiantPrism.Tooltip	5	5	5	0	0	0	83FF4D*1 C2BDFF*1 FF4D4D*3		pass
+Items.RefulgentPrism.Tooltip	5	5	5	0	0	0	83FF4D*2 C2BDFF*1 FF4D4D*2		pass
+Items.RoyalSlimePrism.Tooltip	2	2	2	0	0	0	D750B0*1 FF5934*1		pass
+Items.SpatialPrism.Tooltip	2	2	2	0	0	0	3D79FC*1 FF5934*1		pass
+Items.TyphoonPrism.Tooltip	2	2	2	0	0	0	50B6D7*1 FF5934*1		pass
+Items.VerdantPrism.Tooltip	5	5	5	0	0	0	83FF4D*1 B6B6B6*2 C2BDFF*1 FF4D4D*1		pass
+Items.VoidsentPrism.Tooltip	2	2	2	0	0	0	353340*1 FF5934*1		pass
+Items.AnomalyByte.Tooltip	2	2	2	0	0	0	2DD2FE*1 ADEEFF*1		pass
+Items.CassiopeaBrooch.Tooltip	2	2	2	0	0	0	2DD2FE*1 ADEEFF*1		pass
+Items.StarfarerSwapper.Tooltip	1	0	1	0	1	0	F1AF42*1		pass
+Items.TwincruxPendant.Tooltip	1	1	1	0	0	0	F1AF42*1		pass
+Items.StellaglyphTier1.Tooltip	4	4	4	0	0	0	EC356F*1 F1AFFF*1 FF1B8D*2		pass
+Items.StellaglyphTier2.Tooltip	4	4	4	0	0	0	EC356F*1 F1AFFF*1 FF1B8D*2		pass
+Items.StellaglyphTier3.Tooltip	4	4	4	0	0	0	EC356F*1 F1AFFF*1 FF1B8D*2		pass
+Items.AgilityFocusTier1.Tooltip	1	1	1	0	0	0	FF1B8D*1		pass
+Items.AgilityFocusTier2.Tooltip	1	1	1	0	0	0	FF1B8D*1		pass
+Items.AgilityFocusTier3.Tooltip	1	1	1	0	0	0	FF1B8D*1		pass
+Items.ConstitutionFocusTier1.Tooltip	1	1	1	0	0	0	FF1B8D*1		pass
+Items.ConstitutionFocusTier2.Tooltip	1	1	1	0	0	0	FF1B8D*1		pass
+Items.ConstitutionFocusTier3.Tooltip	1	1	1	0	0	0	FF1B8D*1		pass
+Items.LuckFocusTier1.Tooltip	1	1	1	0	0	0	FF1B8D*1		pass
+Items.LuckFocusTier2.Tooltip	1	1	1	0	0	0	FF1B8D*1		pass
+Items.LuckFocusTier3.Tooltip	1	1	1	0	0	0	FF1B8D*1		pass
+Items.PowerFocusTier1.Tooltip	1	1	1	0	0	0	FF1B8D*1		pass
+Items.PowerFocusTier2.Tooltip	1	1	1	0	0	0	FF1B8D*1		pass
+Items.PowerFocusTier3.Tooltip	1	1	1	0	0	0	FF1B8D*1		pass
+Items.ResistanceFocusTier1.Tooltip	1	1	1	0	0	0	FF1B8D*1		pass
+Items.ResistanceFocusTier2.Tooltip	1	1	1	0	0	0	FF1B8D*1		pass
+Items.ResistanceFocusTier3.Tooltip	1	1	1	0	0	0	FF1B8D*1		pass
+Items.StellarFocusBaseTier1.Tooltip	1	1	1	0	0	0	FF1B8D*1		pass
+Items.StellarFocusBaseTier2.Tooltip	1	1	1	0	0	0	FF1B8D*1		pass
+Items.StellarFocusBaseTier3.Tooltip	1	1	1	0	0	0	FF1B8D*1		pass
+Items.WealthFocusTier1.Tooltip	1	1	1	0	0	0	FF1B8D*1		pass
+Items.WealthFocusTier2.Tooltip	1	1	1	0	0	0	FF1B8D*1		pass
+Items.WealthFocusTier3.Tooltip	1	1	1	0	0	0	FF1B8D*1		pass
+Items.GeminiPrism.Tooltip	3	3	3	0	0	0	40F1FF*1 FF4040*1 FF5934*1		pass
+Items.ReprintedBlueprint.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.SigilOfHope.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.GarmentsOfWinterRainAttire.Tooltip	1	1	1	0	0	0	C0C0C0*1		pass
+Items.SeventhSigilAutumnAttire.Tooltip	1	1	1	0	0	0	C0C0C0*1		pass
+Items.CosmoturgyStationItem.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.CapedFeather.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.KnightsShovelhead.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.ResonanceGem.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.AetherBarrel.Tooltip	3	3	3	0	0	0	9DE0DC*2 D294FF*1		pass
+Items.AetherBarrel.TooltipAttached	2	2	2	0	0	0	9DE0DC*2		pass
+Items.ChoiceGlasses.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.NookMilesTicket.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.RedSpiderLily.Tooltip	3	3	3	0	0	0	BD3535*2 D294FF*1		pass
+Items.RedSpiderLily.TooltipAttached	2	2	2	0	0	0	BD3535*2		pass
+Items.TarotCard.Tooltip	2	2	2	0	0	0	D294FF*1 FF7DEF*1		pass
+Items.TarotCard.TooltipAttached.Fool	1	1	1	0	0	0	FF7DEF*1		pass
+Items.TarotCard.TooltipAttached.Magician	1	1	1	0	0	0	FF7DEF*1		pass
+Items.TarotCard.TooltipAttached.Priestess	1	1	1	0	0	0	FF7DEF*1		pass
+Items.TarotCard.TooltipAttached.Empress	1	1	1	0	0	0	FF7DEF*1		pass
+Items.TarotCard.TooltipAttached.Emperor	1	1	1	0	0	0	FF7DEF*1		pass
+Items.TarotCard.TooltipAttached.Heirophant	1	1	1	0	0	0	FF7DEF*1		pass
+Items.TarotCard.TooltipAttached.Lovers	1	1	1	0	0	0	FF7DEF*1		pass
+Items.TarotCard.TooltipAttached.Chariot	1	1	1	0	0	0	FF7DEF*1		pass
+Items.TarotCard.TooltipAttached.Justice	1	1	1	0	0	0	FF7DEF*1		pass
+Items.TarotCard.TooltipAttached.Hermit	1	1	1	0	0	0	FF7DEF*1		pass
+Items.TarotCard.TooltipAttached.Fortune	1	1	1	0	0	0	FF7DEF*1		pass
+Items.TarotCard.TooltipAttached.Strength	1	1	1	0	0	0	FF7DEF*1		pass
+Items.TarotCard.TooltipAttached.HangedMan	1	1	1	0	0	0	FF7DEF*1		pass
+Items.TarotCard.TooltipAttached.Temperance	1	1	1	0	0	0	FF7DEF*1		pass
+Items.TarotCard.TooltipAttached.Devil	1	1	1	0	0	0	FF7DEF*1		pass
+Items.TarotCard.TooltipAttached.Tower	1	1	1	0	0	0	FF7DEF*1		pass
+Items.TarotCard.TooltipAttached.Star	1	1	1	0	0	0	FF7DEF*1		pass
+Items.TarotCard.TooltipAttached.Moon	1	1	1	0	0	0	FF7DEF*1		pass
+Items.TarotCard.TooltipAttached.Sun	1	1	1	0	0	0	FF7DEF*1		pass
+Items.ArgentumShard.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.NetheriteBar.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.PearlescentOrb.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.PhantomMask.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.PrimeCut.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.DekuNut.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.ElectricGuitarPick.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.MatterManipulator.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.PowerMoon.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.Rageblade.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.YoumuHilt.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.BottledChaos.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.GuppyHead.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.MagicSigil.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.MeleeSigil.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.Pawn.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.RangedSigil.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.SummonSigil.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.Trumpet.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.MalsaineDraught.Tooltip	1	1	1	0	0	0	F1AF42*1		pass
+Items.BlackLightbulb.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.ChronalDeccelerator.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.DescenderGemstone.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.MercenaryAuracite.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.MindflayerWorm.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.MonsterTooth.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.OnyxJackal.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.RuinedCrown.Tooltip	3	3	3	0	0	0	6ECBA5*2 D294FF*1		pass
+Items.RuinedCrown.TooltipAttached	2	1	2	0	1	0	6ECBA5*2		pass
+Items.SimulacraShifter.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.CrystalshotCartridge.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.LonelyBand.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.OutbackWrangler.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.StrangeScrap.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.WetCrowbar.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.ScipionesPoint.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.FirstAndFinalSpark.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.RogueLastResort.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.MoonblossomAstrolabe.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.TimestruckHeart.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.VoxelliteTemplate.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.EtherealJudgement.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.SeveredRedThread.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.XenoniteFigurine.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.NomaiRelic.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.TriluneSilver.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.RenegadeTechnomancerSynthweavePrecursor.Tooltip	1	1	1	0	0	0	956BE3*1		pass
+Items.Aeonseal.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+Items.GarridineGadget.Tooltip	1	1	1	0	0	0	D294FF*1		pass
+UIElements.Cosmoturgy.CurrentWeapon	1	0	1	0	1	0	4A91FF*1		pass
+Buffs.AsphodeneBlessing.DisplayName	1	1	1	0	0	0	5DC5DE*1		pass
+Buffs.EridaniBlessing.DisplayName	1	1	1	0	0	0	9F5DDE*1		pass
+Buffs.PortalReady.DisplayName	1	0	1	0	1	0	DE5D5D*1		pass
+Buffs.BifrostCooldown.DisplayName	1	1	1	0	0	0	EFB43E*1		pass
+Buffs.BleachedWorldTurmoil.DisplayName	1	1	1	0	0	0	EFB43E*1		pass
+Buffs.CityTurmoil.DisplayName	1	1	1	0	0	0	EFB43E*1		pass
+Buffs.DeadPlanetTurmoil.DisplayName	1	1	1	0	0	0	EFB43E*1		pass
+Buffs.DefaultTurmoil.DisplayName	1	1	1	0	0	0	EFB43E*1		pass
+Buffs.MoonTurmoil.DisplayName	1	1	1	0	0	0	EFB43E*1		pass
+Buffs.ObservatoryTurmoil.DisplayName	1	1	1	0	0	0	EFB43E*1		pass
+Buffs.RuinedSpaceshipTurmoil.DisplayName	1	1	1	0	0	0	EFB43E*1		pass
+Buffs.Superimposed.DisplayName	1	1	1	0	0	0	3B9FE4*1		pass
+Buffs.AnomalyBuff.DisplayName	1	1	1	0	0	0	EFB43E*1		pass
+Buffs.ApproachingEvilBuff.DisplayName	1	1	1	0	0	0	EFB43E*1		pass
+Buffs.ArdorInfluence.DisplayName	1	1	1	0	0	0	EFB43E*1		pass
+Buffs.ChaosTurmoil.DisplayName	1	1	1	0	0	0	EFB43E*1		pass
+Buffs.StellaglyphReady.DisplayName	1	1	1	0	0	0	DE5D5D*1		pass
+Buffs.StellarFocusOverlimit.DisplayName	1	1	1	0	0	0	FF0046*1		pass
+Prefix.NovaPrefix1.Tooltip	1	1	1	0	0	0	FEE267*1		pass
+Prefix.NovaPrefix2.Tooltip	1	1	1	0	0	0	FEE267*1		pass
+Prefix.NovaPrefix3.Tooltip	1	1	1	0	0	0	FEE267*1		pass
+Prefix.NovaPrefix4.Tooltip	1	1	1	0	0	0	FEE267*1		pass
+Prefix.BadNovaPrefix1.Tooltip	1	1	1	0	0	0	93917C*1		pass
+Prefix.BadNovaPrefix2.Tooltip	1	1	1	0	0	0	93917C*1		pass
+Configs.StellarNovaHeader	1	1	1	0	0	0	EE9DE0*1		pass
+Configs.PopUpDialogueHeader	1	1	1	0	0	0	C076DF*1		pass
+Configs.DialogueHeader	1	1	1	0	0	0	75C792*1		pass
+Configs.MiscHeader	1	1	1	0	0	0	7A76FF*1		pass

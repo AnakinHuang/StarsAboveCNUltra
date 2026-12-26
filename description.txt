@@ -1,0 +1,15 @@
+[c/FA70CC:星海苍穹] · [c/82EFED:个人深度汉化] The Stars Above · Unofficial CN Ultra
+非官方简体中文补丁
+
+出发前，听听星海旅者还有什么想说的。
+
+补译终章、支线和模组联动对话，校对武器、精华、天体阵列与天体新星。
+按住“武器技能”键可切换简短说明与完整说明。
+
+请启用 The Stars Above 及其依赖，将游戏语言设为简体中文。
+同类汉化补丁仅启用一个。仅客户端需要，原模组的联机要求不变。
+
+适配星海苍穹 v2.2.0.1
+原作 PaperLuigi · 感谢原作简中译者和灾厄维基汉化组。
+图标基于原作图像加注中文角标。
+Unofficial Simplified Chinese localization for The Stars Above. Client only.

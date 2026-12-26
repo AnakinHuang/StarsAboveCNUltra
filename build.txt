@@ -1,0 +1,8 @@
+displayName = [c/FA70CC:星海苍穹] · [c/82EFED:个人深度汉化] The Stars Above · Unofficial CN Ultra
+author = Yuesong Huang (Anakin)
+version = 1.0.0
+side = Client
+modReferences = StarsAbove
+translationMod = true
+sortAfter = StarsAbove
+buildIgnore = .git/*, .vs/*, .vscode/*, .github/*, .idea/*, bin/*, obj/*, docs/*, tools/*, *.csproj, *.md, *.tmod, *.zip, *.user, *.py, .gitignore, .gitattributes, description_workshop.txt, changelog.txt, icon_workshop.png
