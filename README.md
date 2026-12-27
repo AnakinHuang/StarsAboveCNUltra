@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="icon_workshop.png" alt="爱丝福德妮与埃里达妮，星海苍穹 · 个人深度汉化" width="208" height="208">
+<img src="icon.png" width="80" height="80" alt="星海苍穹汉化图标">
 
-# 星海苍穹 · 个人深度汉化
+<h1 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/stars_above_cn_ultra/title/zh/dark.svg"><source media="(prefers-color-scheme: light)" srcset="docs/assets/stars_above_cn_ultra/title/zh/light.svg"><img src="docs/assets/stars_above_cn_ultra/title/zh/light.svg" width="372" alt="星海苍穹 &#183; 个人深度汉化"></picture><br><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/stars_above_cn_ultra/title/en/dark.svg"><source media="(prefers-color-scheme: light)" srcset="docs/assets/stars_above_cn_ultra/title/en/light.svg"><img src="docs/assets/stars_above_cn_ultra/title/en/light.svg" width="299" alt="The Stars Above &#183; Unofficial CN Ultra"></picture></h1>
 
-**The Stars Above · Unofficial CN Ultra**
-
-打开空间光盘，听听她们怎么说。
+**打开空间光盘，听听她们怎么说。**
 
 [![版本](https://img.shields.io/badge/v1.0.0-个人深度汉化-ba478b)](https://github.com/AnakinHuang/StarsAboveCNUltra/releases) [![tModLoader](https://img.shields.io/badge/tModLoader-1.4.4-347bba)](https://github.com/tModLoader/tModLoader) [![The Stars Above](https://img.shields.io/badge/The_Stars_Above-v2.2.0.1-6557ba)](https://steamcommunity.com/sharedfiles/filedetails/?id=2563862309)
+
+<img src="icon_workshop.png" width="288" alt="爱丝福德妮与埃里达妮，星海苍穹 · 个人深度汉化">
 
 [工坊订阅汉化](https://steamcommunity.com/sharedfiles/filedetails/?id=3863511478) · [手动下载](https://github.com/AnakinHuang/StarsAboveCNUltra/releases) · [订阅原模组](https://steamcommunity.com/sharedfiles/filedetails/?id=2563862309) · [反馈译文](https://github.com/AnakinHuang/StarsAboveCNUltra/issues) · [English](#english)
 
@@ -64,6 +64,80 @@
 **The Stars Above · Unofficial CN Ultra** is a client-side Simplified Chinese localization patch maintained by Anakin. It builds on the bundled Chinese translation of [The Stars Above](https://steamcommunity.com/sharedfiles/filedetails/?id=2563862309) by PaperLuigi and the original team. This release targets v2.2.0.1 on tModLoader 1.4.4.
 
 Enable the original mod and its dependencies. [Subscribe to the patch on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863511478) or install `StarsAboveCNUltra.tmod` manually from [Releases](https://github.com/AnakinHuang/StarsAboveCNUltra/releases). Choose one method, select Simplified Chinese and reload. Other languages are unchanged.
+
+## 🧩 Anakin's QoL Collection / 同作者模组
+
+<div align="center">
+
+<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3850056975"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/AnakinHuang/ProjectZenith/main/docs/assets/collection/background.png"><img src="https://raw.githubusercontent.com/AnakinHuang/ProjectZenith/main/docs/assets/collection/background.gif" width="480" alt="Anakin's QoL Collection / Anakin 的自制模组合集"></picture></a>
+
+**Your game. Your control.**<br>
+**你的游戏，由你掌控。**
+
+五款工具，一套毕业装备。使用汉化无需订阅合集。<br>
+*Five QoL tools and an endgame armor set. All optional.*
+
+[🎮 工坊合集 / Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3850056975) · [📚 安装指南 / Guide](https://github.com/AnakinHuang/ProjectZenith/blob/main/docs/collection.md)
+
+</div>
+
+<ul>
+  <li>
+    <img src="https://raw.githubusercontent.com/AnakinHuang/MovementSpeedLimiter/main/docs/assets/movement_speed_limiter/icon/small.png" width="30" height="30" alt="MovementSpeedLimiter icon">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AnakinHuang/MovementSpeedLimiter/main/docs/assets/movement_speed_limiter/title/dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AnakinHuang/MovementSpeedLimiter/main/docs/assets/movement_speed_limiter/title/light.svg">
+      <img src="https://raw.githubusercontent.com/AnakinHuang/MovementSpeedLimiter/main/docs/assets/movement_speed_limiter/title/light.svg" width="316" alt="Movement Speed Limiter 移动速度限制器">
+    </picture>
+    <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3849511589">🎮&nbsp;Workshop</a>&nbsp;/&nbsp;<a href="https://github.com/AnakinHuang/MovementSpeedLimiter">💻&nbsp;GitHub</a>
+  </li>
+  <li>
+    <img src="https://raw.githubusercontent.com/AnakinHuang/LiveModConfig/main/docs/assets/live_mod_config/icon/small.png" width="30" height="30" alt="LiveModConfig icon">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AnakinHuang/LiveModConfig/main/docs/assets/live_mod_config/title/dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AnakinHuang/LiveModConfig/main/docs/assets/live_mod_config/title/light.svg">
+      <img src="https://raw.githubusercontent.com/AnakinHuang/LiveModConfig/main/docs/assets/live_mod_config/title/light.svg" width="243" alt="Live Mod Config 模组实时配置器">
+    </picture>
+    <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3850561384">🎮&nbsp;Workshop</a>&nbsp;/&nbsp;<a href="https://github.com/AnakinHuang/LiveModConfig">💻&nbsp;GitHub</a>
+  </li>
+  <li>
+    <img src="https://raw.githubusercontent.com/AnakinHuang/OpacityTransparencyController/main/docs/assets/opacity_transparency_controller/icon/small.png" width="30" height="30" alt="OpacityTransparencyController icon">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AnakinHuang/OpacityTransparencyController/main/docs/assets/opacity_transparency_controller/title/dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AnakinHuang/OpacityTransparencyController/main/docs/assets/opacity_transparency_controller/title/light.svg">
+      <img src="https://raw.githubusercontent.com/AnakinHuang/OpacityTransparencyController/main/docs/assets/opacity_transparency_controller/title/light.svg" width="376" alt="Opacity &amp; Transparency Controller 透明度控制器">
+    </picture>
+    <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3850014669">🎮&nbsp;Workshop</a>&nbsp;/&nbsp;<a href="https://github.com/AnakinHuang/OpacityTransparencyController">💻&nbsp;GitHub</a>
+  </li>
+  <li>
+    <img src="https://raw.githubusercontent.com/AnakinHuang/SummonBuffManager/main/docs/assets/summon_buff_manager/icon/small.png" width="30" height="30" alt="SummonBuffManager icon">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AnakinHuang/SummonBuffManager/main/docs/assets/summon_buff_manager/title/dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AnakinHuang/SummonBuffManager/main/docs/assets/summon_buff_manager/title/light.svg">
+      <img src="https://raw.githubusercontent.com/AnakinHuang/SummonBuffManager/main/docs/assets/summon_buff_manager/title/light.svg" width="331" alt="Summon &amp; Buff Manager 召唤与Buff管理器">
+    </picture>
+    <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3854022157">🎮&nbsp;Workshop</a>&nbsp;/&nbsp;<a href="https://github.com/AnakinHuang/SummonBuffManager">💻&nbsp;GitHub</a>
+  </li>
+  <li>
+    <img src="https://raw.githubusercontent.com/AnakinHuang/EquipmentVanitySwitch/main/docs/assets/equipment_vanity_switch/icon/small.png" width="30" height="30" alt="EquipmentVanitySwitch icon">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AnakinHuang/EquipmentVanitySwitch/main/docs/assets/equipment_vanity_switch/title/dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AnakinHuang/EquipmentVanitySwitch/main/docs/assets/equipment_vanity_switch/title/light.svg">
+      <img src="https://raw.githubusercontent.com/AnakinHuang/EquipmentVanitySwitch/main/docs/assets/equipment_vanity_switch/title/light.svg" width="349" alt="Equipment &amp; Vanity Switch 装备与时装切换器">
+    </picture>
+    <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3854015368">🎮&nbsp;Workshop</a>&nbsp;/&nbsp;<a href="https://github.com/AnakinHuang/EquipmentVanitySwitch">💻&nbsp;GitHub</a>
+  </li>
+  <li>
+    <picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/AnakinHuang/ProjectZenith/main/docs/assets/project_zenith/icon/small.png"><img src="https://raw.githubusercontent.com/AnakinHuang/ProjectZenith/main/docs/assets/project_zenith/icon/small.gif" width="30" height="30" alt="Project Zenith icon"></picture>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AnakinHuang/ProjectZenith/main/docs/assets/project_zenith/title/dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AnakinHuang/ProjectZenith/main/docs/assets/project_zenith/title/light.svg">
+      <img src="https://raw.githubusercontent.com/AnakinHuang/ProjectZenith/main/docs/assets/project_zenith/title/light.svg" width="182" alt="Project Zenith 天顶计划">
+    </picture>
+    <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3860534726">🎮&nbsp;Workshop</a>&nbsp;/&nbsp;<a href="https://github.com/AnakinHuang/ProjectZenith">💻&nbsp;GitHub</a> / <a href="https://github.com/AnakinHuang/ProjectZenith/blob/main/docs/actions.md">🎬&nbsp;Gameplay&nbsp;/&nbsp;实录</a>
+    <br>Optional endgame gear, combat abilities and reforging / 可选毕业装备、战斗能力与重铸
+  </li>
+</ul>
 
 ## 致谢
 
