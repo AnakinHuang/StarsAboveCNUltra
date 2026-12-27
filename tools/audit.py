@@ -108,11 +108,49 @@ def color_counts(text):
     return Counter(tag[3:9].upper() for tag in COLOR.findall(text))
 
 
+# Only these keys may add a status line. Strip the exact line before comparing
+# the original colors, item links and parameter counts. Config and prism text
+# can also be drawn without Terraria's item chat parser.
+def status_lines():
+    lines = {}
+    def item(name, text, color="FFBE73", *, both=False):
+        for suffix in (("Tooltip", "ShortTooltip") if both else ("Tooltip",)):
+            lines[f"Items.{name}.{suffix}"] = f"[c/{color}:【{text}】]\n"
+
+    item("OriginInfinity", "武器特效未实装，以下为预留说明", both=True)
+    item("RupturedHeaven", "武器开发中，部分效果尚未完成", both=True)
+    item("IgnitionAstra", "原作标注为已移除武器", "BCC3D8", both=True)
+    item("Persephone", "无法正常获得", "BCC3D8", both=True)
+    item("EveryMomentMatters", "当前版本无合成配方", "BCC3D8", both=True)
+    item("EssenceOfTheCosmos", "原作标注为不可获得", "BCC3D8")
+    for name in ("EssenceOfPerfection", "EssenceOfTheUnderworldGoddess"):
+        item(name, "无法正常获得", "BCC3D8")
+    for name in ("PrismOfTheCosmicPhoenix", "PrismOfTheRuinedKing"):
+        item(name, "旧版棱晶，无法正常获得", "BCC3D8")
+    for name in ("BlackSilenceGloves", "BlackSilenceHead", "ManifestationCape",
+                 "RedMistBody", "RedMistGloves", "RedMistHead", "RedMistLegs"):
+        item(name, "仅作外观，无法单独获得", "A6D7EB")
+    item("LunaYSol", "原作预留", "BCC3D8")
+    for bonus in ("PaleHeart", "Pyrogenic"):
+        lines[f"StellarNova.StellarPrisms.{bonus}AspectBonus"] = "【此加成尚未实装】"
+    lines["Configs.StarsAboveServersideConfig.DisableBossAggro.Tooltip"] = "【开发中】"
+    return lines
+
+
+STATUS_LINES = status_lines()
+
+
 def validate_rich(en, zh, patch):
     """Compare effective text including inherited translations, allowing Chinese word order."""
     counts = Counter()
+    require(STATUS_LINES.keys() <= patch.keys(), "Missing status translations")
     for key, original in en.items():
         text = patch.get(key, zh.get(key, original))
+        if key in STATUS_LINES:
+            prefix = STATUS_LINES[key]
+            require(text.startswith(prefix) and text.count(prefix.rstrip()) == 1, f"Status: {key}")
+            text = text.removeprefix(prefix)
+            require(text.strip() and not text.startswith(("【", "\\n")), f"Status body: {key}")
         if key == "Items.SpatialDisk.Tooltip":
             require(text.endswith(CREDIT), f"Missing translation credits: {key}")
             text = text.removesuffix(CREDIT)
@@ -128,6 +166,7 @@ def validate_rich(en, zh, patch):
         counts["colors"] += len(COLOR.findall(original))
         counts["inline"] += len(INLINE.findall(original))
         counts["slots"] += len(TOKEN.findall(pattern))
+    print(f"Verified {len(STATUS_LINES)} status labels, including all five long/short pairs.")
     print(f"Matched {counts['colors']} colors in {counts['keys']} keys, "
           f"{counts['inline']} inline tags and {counts['slots']} parameters. Chinese credits checked separately.")
 
@@ -205,4 +244,3 @@ if __name__ == "__main__":
         sys.exit(main())
     except (OSError, ValueError, KeyError, IndexError, TypeError, struct.error, zlib.error) as exc:
         sys.exit(f"Audit failed: {exc}")
-

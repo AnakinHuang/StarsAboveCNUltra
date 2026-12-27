@@ -1,0 +1,29 @@
+[h1]🌌 The Stars Above · Unofficial CN Ultra[/h1]
+[b]A Simplified Chinese translation for [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2563862309]The Stars Above[/url].[/b]
+This independent patch builds on the original Chinese localization. It only changes text when you play in Simplified Chinese. If you play in English, you can skip it.
+
+[b]v1.1.0 · The Stars Above v2.2.0.1 · tModLoader 1.4.4 · Client only[/b]
+
+[h2]💫 From your first Essence to the final chapter[/h2]
+[list]
+[*]Revised dialogue for both Starfarers, the ending, side stories and selected crossovers with Calamity, Fargo's and Thorium.
+[*]Matched names across 120 Essences, recipes and weapon memories. Added 127 short weapon descriptions while retaining the original color cues and item icons.
+[*]Reviewed the Stellar Array, Stellar Novas, prisms, settings and selected combat messages. The patch adds 720 Chinese entries and revises 4,237 existing entries.
+[/list]
+[h2]📖 New in v1.1.0[/h2]
+Short and full tooltips now distinguish unfinished weapon effects, unavailable items and missing recipes. The note on Origin Infinity applies to the weapon's planned effects only. The Stellar Nova has its own mechanics. This patch changes no attacks, recipes or save data.
+
+[h2]🎮 Getting started[/h2]
+Enable The Stars Above and its dependencies. Enable one Chinese translation patch, reload your mods and select Simplified Chinese. Hover over the translation icon in Manage Mods to check for StarsAbove. Hold the Weapon Action key over a supported weapon to switch descriptions.
+
+[h2]🛠️ Compatibility & feedback[/h2]
+Only clients need this patch. The original mod's multiplayer requirements still apply. Replacements for hard-coded text turn off on other versions of The Stars Above. Localization files still load.
+Please include both mod versions, the item or Starfarer, how to reproduce the issue and a screenshot. For layout issues, include your UI scale. Mark story spoilers.
+
+[h2]🔗 Project Links[/h2]
+[url=https://github.com/AnakinHuang/StarsAboveCNUltra]GitHub[/url] · [url=https://github.com/AnakinHuang/StarsAboveCNUltra/issues/new/choose]Report a translation issue[/url] · [url=https://github.com/AnakinHuang/StarsAboveCNUltra/blob/main/changelog.txt]Changelog[/url] · [url=https://github.com/AnakinHuang/StarsAboveCNUltra/blob/main/docs/QA.md]Review notes[/url]
+
+[h2]💜 Credits[/h2]
+The Stars Above was created by PaperLuigi and the original team. Thanks to all contributors to the bundled translation, including Soammer, MeireiHakuya, 亚砜 and Yukiko, as well as the Calamity Wiki translation team and 猫化亚砜. Original artwork and logos belong to their respective creators. The added “中” identifies this unofficial translation.
+
+🧩 More by Anakin  [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3850056975]Anakin's QoL Collection[/url] · Five QoL tools and an endgame armor set. All optional.

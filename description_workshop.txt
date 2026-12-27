@@ -1,27 +1,46 @@
-[h1]星海苍穹 · 个人深度汉化 The Stars Above · Unofficial CN Ultra[/h1]
+[h1]🌌 星海苍穹 · 个人深度汉化 The Stars Above · Unofficial CN Ultra[/h1]
+[b]打开空间光盘，听听她们怎么说。[/b]
+
 一枚空间光盘，两位星海旅者。她们陪你打完第一只史莱姆，也会在群星深处，等你听完最后一个故事。
 
-这是为 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2563862309]The Stars Above[/url] 制作的非官方简体中文补丁。沿用玩家熟悉的名字，在原有简中基础上补译、校对。
+这是为 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2563862309]The Stars Above[/url] 制作的非官方简体中文补丁。沿用原作内置译文和玩家熟悉的名字，由 Anakin 独立补译、校对。
+[b]补丁 v1.1.0 · 原作 v2.2.0.1 · tModLoader 1.4.4 · 仅客户端[/b]
 
-[h2]从第一份精华到最后一段追忆[/h2]
+[h2]📝 打完史莱姆王，她们各有话说[/h2]
+[b]爱丝福德妮[/b]　等等，刚才那个忍者，你们也看见了吧？不会只有我看见了吧？
+[b]埃里达妮[/b]　希望它这次能死透。我知道，史莱姆向来不太乐意这么做。
+
+校对时，我希望即使把名字遮住，你也能听出是谁在说话。
+
+[h2]💫 从第一份精华到最后一段追忆[/h2]
 [list]
-[*]补译终章、安迪尔支线，以及灾厄、法狗和瑟银的联动对白。校正两条旅者路线中错位的台词。
-[*]整理 120 份精华的获取途径和制作用途。找到喜欢的武器，就能按同一个名字去查配方。
-[*]补齐 127 条武器简述。想看触发条件、持续时间和冷却，按住“武器技能”键即可切换长短说明。
-[*]保留原版的技能配色、状态高亮和物品图标，长短说明采用同一套术语。
-[*]校对天体阵列、诅咒、天体新星、棱晶、武器追忆与设置项，补充弹幕名称和地图提示。
-[*]补译原作 v2.2.0.1 中部分单独写在程序里的选项、姓名栏、档案标题和战斗提示。原作版本变化时，这部分会自动停用。
+[*]校对两位旅者从初遇到终章的台词和选项，补译安迪尔支线与部分灾厄、法狗、瑟银联动对白。
+[*]梳理 120 份精华的来源与用途。背包里看到的武器名，在配方和追忆里也能找到。
+[*]补齐 127 条武器简述。保留原作的技能配色、状态高亮和物品图标，长短说明采用同一套术语。
+[*]校对天体阵列、诅咒、天体新星、棱晶与设置，补译部分姓名栏、档案标题和战斗提示。
 [/list]
+共新增 720 项简中内容，修订 4,237 项内置译文，按语言键计共 4,957 项。
 
-[h2]如何使用[/h2]
-启用星海苍穹及其依赖，再启用本补丁，重载模组并使用简体中文。联机时本补丁仅需在客户端启用。同一时间请只启用一个星海苍穹中文补丁。
+[h2]📖 v1.1.0 · 读懂武器的第一行[/h2]
+有些武器保留了完整的招式说明，原作却还没实现其中的特效。现在长短说明都会先告诉你它们的状态，再保留原来的招式与故事。
+例如，“起源，无垠”的提示只针对武器预留的特效，同名天体新星另有独立机制。“破碎天堂”仍在开发中，“完美谢幕”则是本版没有合成配方。
 
-当前校对基准为星海苍穹 v2.2.0.1。遇到漏译、错字、说明与实战不符或显示不全，欢迎附上截图、双方版本、所选旅者和触发场景。涉及后期剧情时请先标注剧透。
+[h2]🎮 如何使用[/h2]
+[list]
+[*]启用星海苍穹及其依赖，再启用本补丁，重载模组并将游戏语言设为简体中文。
+[*]在“管理模组”中将鼠标移到汉化的翻译标志上，应能看到 StarsAbove。同一时间只启用一份星海苍穹汉化。
+[*]在按键设置中绑定“武器技能”。将鼠标移到支持简述的武器上，按住该键即可切换长短说明。
+[/list]
+[h2]🛠️ 兼容与反馈[/h2]
+联机时仅客户端需要汉化，原模组的联机要求不变。补丁不改战斗数值、配方或存档。停用并重载即可恢复内置译文。
+校对基准为原作 v2.2.0.1。原作版本变化后，程序内固定文字的补译会自动停用，语言表仍会加载。语音和图片内的文字保持原样。
+若发现错字、漏译或说明与实际效果不符，欢迎附原作与补丁版本、旅者或物品名、触发场景和截图。显示问题请注明界面缩放，后期剧情请标注剧透。
 
-[url=https://github.com/AnakinHuang/StarsAboveCNUltra]项目主页[/url] · [url=https://github.com/AnakinHuang/StarsAboveCNUltra/issues]反馈译文[/url]
+[h2]🔗 Project Links / 项目链接[/h2]
+[url=https://github.com/AnakinHuang/StarsAboveCNUltra]项目主页[/url] · [url=https://github.com/AnakinHuang/StarsAboveCNUltra/issues/new/choose]反馈译文[/url] · [url=https://github.com/AnakinHuang/StarsAboveCNUltra/blob/main/changelog.txt]更新日志[/url] · [url=https://github.com/AnakinHuang/StarsAboveCNUltra/blob/main/docs/Glossary.md]术语与文风[/url] · [url=https://github.com/AnakinHuang/StarsAboveCNUltra/blob/main/docs/QA.md]校对记录[/url]
 
-[h2]致谢[/h2]
+[h2]💜 致谢[/h2]
 原作由 PaperLuigi 和原作团队制作。感谢内置简中译者、灾厄维基汉化组、猫化亚砜，以及原作页面署名的 Soammer（夏沫）、MeireiHakuya（冥岭白夜）、亚砜和 Yukiko（羽曦）。
 这是独立维护的非官方汉化，需另行安装原模组。图标沿用 The Stars Above 的原作图像，右下角加注“中”字以便识别。原图与标识归原作者所有。
 
-Unofficial Simplified Chinese localization for The Stars Above. Requires the original mod. Client only.
+🧩 同作者模组  [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3850056975]Anakin's QoL Collection[/url] · 五款工具和一套毕业装备，均为可选内容。

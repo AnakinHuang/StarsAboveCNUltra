@@ -6,7 +6,7 @@
 
 **打开空间光盘，听听她们怎么说。**
 
-[![版本](https://img.shields.io/badge/v1.0.0-个人深度汉化-ba478b)](https://github.com/AnakinHuang/StarsAboveCNUltra/releases) [![tModLoader](https://img.shields.io/badge/tModLoader-1.4.4-347bba)](https://github.com/tModLoader/tModLoader) [![The Stars Above](https://img.shields.io/badge/The_Stars_Above-v2.2.0.1-6557ba)](https://steamcommunity.com/sharedfiles/filedetails/?id=2563862309)
+[![版本](https://img.shields.io/badge/v1.1.0-个人深度汉化-ba478b)](https://github.com/AnakinHuang/StarsAboveCNUltra/releases) [![tModLoader](https://img.shields.io/badge/tModLoader-1.4.4-347bba)](https://github.com/tModLoader/tModLoader) [![The Stars Above](https://img.shields.io/badge/The_Stars_Above-v2.2.0.1-6557ba)](https://steamcommunity.com/sharedfiles/filedetails/?id=2563862309)
 
 <img src="icon_workshop.png" width="288" alt="爱丝福德妮与埃里达妮，星海苍穹 · 个人深度汉化">
 
@@ -40,6 +40,13 @@
 
 </details>
 
+### v1.1.0 · 先看武器的第一行
+
+> **【武器特效未实装，以下为预留说明】**<br>
+> 手持时将天体新星替换为“无尽之剑”，攻击时积攒天体新星能量
+
+这是武器“起源，无垠”的完整说明开头。切换到简述，第一行仍然保留。同名天体新星另有独立机制。像“完美谢幕”这样仍有射击逻辑、但本版没有合成配方的武器，会单独标明“当前版本无合成配方”。[查看校对依据](docs/QA.md)
+
 ## 安装与使用
 
 1. 在 tModLoader 1.4.4 中订阅并启用 [The Stars Above](https://steamcommunity.com/sharedfiles/filedetails/?id=2563862309) 及其依赖。当前校对基准为 **v2.2.0.1**。
@@ -55,13 +62,13 @@
 
 如果发现一句话不顺、同一件物品有两个名字，或说明和实际操作对不上，欢迎[开一个议题](https://github.com/AnakinHuang/StarsAboveCNUltra/issues/new/choose)。请附上原作版本、补丁版本、旅者或物品名称和触发场景。显示问题请带上界面缩放和截图，剧情剧透请在标题里标明。
 
-首版新增 720 个简中键，修订 4,236 个已有键，共 4,956 项。按语言键统计，同一句话在不同场景出现会分别计数。
+v1.1.0 共新增 720 个简中键，修订 4,237 个已有键，共 4,957 项。按语言键统计，同一句话在不同场景出现会分别计数。
 
 [更新日志](changelog.txt) · [术语与文风](docs/Glossary.md) · [校对记录](docs/QA.md) · [维护与构建](docs/Maintenance.md) · [原作与译者署名](THIRD_PARTY_NOTICES.md)
 
 ## English
 
-**The Stars Above · Unofficial CN Ultra** is a client-side Simplified Chinese localization patch maintained by Anakin. It builds on the bundled Chinese translation of [The Stars Above](https://steamcommunity.com/sharedfiles/filedetails/?id=2563862309) by PaperLuigi and the original team. This release targets v2.2.0.1 on tModLoader 1.4.4.
+**The Stars Above · Unofficial CN Ultra** is a client-side Simplified Chinese localization patch maintained by Anakin. It builds on the bundled Chinese translation of [The Stars Above](https://steamcommunity.com/sharedfiles/filedetails/?id=2563862309) by PaperLuigi and the original team. This release targets v2.2.0.1 on tModLoader 1.4.4. Short and full descriptions flag unfinished weapon effects separately from missing recipes.
 
 Enable the original mod and its dependencies. [Subscribe to the patch on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863511478) or install `StarsAboveCNUltra.tmod` manually from [Releases](https://github.com/AnakinHuang/StarsAboveCNUltra/releases). Choose one method, select Simplified Chinese and reload. Other languages are unchanged.
 
