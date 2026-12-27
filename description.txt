@@ -10,7 +10,7 @@
 请启用 The Stars Above 及其依赖，将游戏语言设为简体中文。
 同类汉化补丁仅启用一个。仅客户端需要，原模组的联机要求不变。
 
-适配星海苍穹 v2.2.0.1
+校对基准为星海苍穹 v2.2.0.1。原作更新后，仍能匹配的译文会继续生效。
 原作 PaperLuigi · 感谢原作简中译者和灾厄维基汉化组。
 图标基于原作图像加注中文角标。
 Unofficial Simplified Chinese localization for The Stars Above. Client only.

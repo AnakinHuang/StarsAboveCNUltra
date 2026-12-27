@@ -1,3 +1,12 @@
+v1.1.1 · 原作更新后的翻译兼容 · 2026-12-27
+原作更新后，已有译文会继续按语言键生效。写在代码里的固定文字按所在方法和原文逐项核对，个别改写或移位的句子不影响其他翻译。
+姓名栏单独检查显示位置。遇到无法识别的新布局时保留原样。新增内容可能暂时沿用原作文本，改写过的条目也可能仍显示旧译。
+保留上一版的武器状态提示、技能配色和物品图标。仍为仅客户端的简体中文补丁。
+
+v1.1.1 · Translation compatibility
+Existing translations follow their language keys across updates. The patch checks each hardcoded line against its original method and wording, and verifies the speaker label separately.
+New lines may use the original text, and revised entries may still show an earlier translation. Other languages and gameplay are unchanged.
+
 v1.1.0 · 武器说明与状态提示 · 2026-12-27
 基于 The Stars Above v2.2.0.1，校订 35 项。现有补丁覆盖 4,957 项，其中新增 720 项，修订 4,237 项。
 为“起源，无垠”等五把武器的简述与完整说明加上对应提示，保留预留招式与引文。同名天体新星不变。

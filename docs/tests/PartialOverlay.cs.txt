@@ -1,0 +1,66 @@
+// Synthetic upstream for an isolated -nosteam profile only. Do not install
+// alongside the real StarsAbove. See docs/Maintenance.md for the fixture.
+using System;
+using System.Runtime.CompilerServices;
+using Terraria.Localization;
+using Terraria.ModLoader;
+
+namespace StarsAbove.Dialogue
+{
+    public static class VNScenes
+    {
+        [MethodImpl(MethodImplOptions.NoInlining)]
+        public static string[] SetupVNSystem() => new[]
+        {
+            "I'd like the full explanation.",
+            "I've already read the new instructions.",
+            "Critical cast!"
+        };
+    }
+}
+
+namespace StarsAbove
+{
+    public class StarsAbovePlayer
+    {
+        [MethodImpl(MethodImplOptions.NoInlining)]
+        public string ProcessTriggers() => "Critical cast!";
+    }
+
+    public sealed class PartialOverlayTest : ModSystem
+    {
+        public override void PostSetupRecipes()
+        {
+            string culture = Language.ActiveCulture.Name;
+            bool chinese = culture == "zh-Hans";
+            string[] lines = Dialogue.VNScenes.SetupVNSystem();
+            string kept = Language.GetTextValue("Mods.StarsAbove.Subworlds.Observatory.DisplayName");
+            string newKey = Language.GetTextValue("Mods.StarsAbove.CompatibilityProbeNew");
+            string other = new StarsAbovePlayer().ProcessTriggers();
+            string speaker = new UI.VN.VN().Update();
+            void Equal(string actual, string expected)
+            {
+                if (actual != expected)
+                    throw new Exception("Partial overlay: " + actual + " != " + expected);
+            }
+            Equal(lines[0], chinese ? "请详细说说吧。" : "I'd like the full explanation.");
+            Equal(lines[1], "I've already read the new instructions.");
+            Equal(lines[2], "Critical cast!");
+            Equal(other, chinese ? "会心施法！" : "Critical cast!");
+            Equal(speaker, "Asphodene");
+            Equal(kept, chinese ? "极北之观星台" : "Observatory in a revised world");
+            Equal(newKey, chinese ? "原作新增文字" : "New upstream text");
+            Console.WriteLine($"[PARTIAL] PASS 7 {culture} {kept} {newKey}");
+        }
+    }
+}
+
+namespace StarsAbove.UI.VN
+{
+    public sealed class VN
+    {
+        // The old UI label read is gone. The character ID must survive.
+        [MethodImpl(MethodImplOptions.NoInlining)]
+        public string Update() => "Asphodene";
+    }
+}

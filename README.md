@@ -6,7 +6,7 @@
 
 **打开空间光盘，听听她们怎么说。**
 
-[![版本](https://img.shields.io/badge/v1.1.0-个人深度汉化-ba478b)](https://github.com/AnakinHuang/StarsAboveCNUltra/releases) [![tModLoader](https://img.shields.io/badge/tModLoader-1.4.4-347bba)](https://github.com/tModLoader/tModLoader) [![The Stars Above](https://img.shields.io/badge/The_Stars_Above-v2.2.0.1-6557ba)](https://steamcommunity.com/sharedfiles/filedetails/?id=2563862309)
+[![版本](https://img.shields.io/badge/v1.1.1-个人深度汉化-ba478b)](https://github.com/AnakinHuang/StarsAboveCNUltra/releases) [![tModLoader](https://img.shields.io/badge/tModLoader-1.4.4-347bba)](https://github.com/tModLoader/tModLoader) [![The Stars Above](https://img.shields.io/badge/The_Stars_Above-v2.2.0.1-6557ba)](https://steamcommunity.com/sharedfiles/filedetails/?id=2563862309)
 
 <img src="icon_workshop.png" width="288" alt="爱丝福德妮与埃里达妮，星海苍穹 · 个人深度汉化">
 
@@ -40,6 +40,10 @@
 
 </details>
 
+### v1.1.1 · 原作更新后
+
+原作更新后，仍能匹配的对话、战斗提示和菜单文字会继续显示中文。个别句子改写或姓名栏位置变化时，其他译文照常生效。
+
 ### v1.1.0 · 先看武器的第一行
 
 > **【武器特效未实装，以下为预留说明】**<br>
@@ -56,7 +60,7 @@
 3. 只启用一份星海苍穹汉化，重载模组并使用简体中文。将鼠标移到本补丁的翻译标志上，应看到 `StarsAbove`。
 4. 在按键设置中绑定「武器技能」。把鼠标移到支持简述的武器上，按住该键即可切换长短说明。
 
-停用本补丁并重载即可恢复内置译文。联机时仍需按原模组要求安装本体和依赖。补丁不改存档或战斗数值。原作版本变化时，程序内固定文字的补译会自动停用，语言表仍会加载。语音和图片中的文字保持原样。
+停用本补丁并重载即可恢复内置译文。联机时仍需按原模组要求安装本体和依赖。补丁不改存档或战斗数值。原作更新后，仍能匹配的固定文字会继续显示中文。遇到改写或移位的文字，补丁会保留原文。语音和图片中的文字保持原样。
 
 ## 反馈与校对
 

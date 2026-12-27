@@ -53,8 +53,8 @@ def locale(data, strict=False):
     return unique(strings(tree["Mods"]["StarsAbove"]))
 
 
-def read_tmod(path):
-    """Read only the two language tables from the installed 1.4.4 mod. Never load its DLL."""
+def read_entries(path, mod, names):
+    """Read selected .tmod resources without loading a DLL."""
     with path.open("rb") as f:
         def number():
             return struct.unpack("<i", f.read(4))[0]
@@ -74,25 +74,47 @@ def read_tmod(path):
         f.seek(276, 1)
         size = number()
         require(size == path.stat().st_size - f.tell(), "Invalid .tmod size")
-        require(string() == "StarsAbove", "Choose the original StarsAbove.tmod")
+        require(string() == mod, f"Expected {mod}.tmod")
         version = string()
         count = number()
         require(0 < count <= 300000, "Unexpected tmod layout")
         index = [(string(), number(), number()) for _ in range(count)]
-        names = {f"Localization/{lang}.hjson": lang for lang in LOCALES}
         found = {}
         for key, length, stored in index:
             require(0 <= stored <= size and length >= 0, "Invalid file size")
             if key not in names:
                 f.seek(stored, 1)
                 continue
-            require(max(length, stored) < 32 * 1024 * 1024, "Unexpected language table size")
+            require(key not in found, f"Duplicate resource: {key}")
+            require(max(length, stored) < 32 * 1024 * 1024, "Unexpected resource size")
             raw = f.read(stored)
             data = raw if length == stored else zlib.decompressobj(-15).decompress(raw, length + 1)
-            require(len(data) == length, f"Invalid language data: {key}")
-            found[names[key]] = locale(data)
-        require(all(l in found for l in LOCALES), "Localization layout changed. Check the .tmod manually.")
+            require(len(data) == length, f"Invalid resource data: {key}")
+            found[key] = data
+        require(set(names) == set(found), f"Missing .tmod resources: {sorted(set(names) - set(found))}")
         return version, loader, found
+
+
+def read_tmod(path):
+    names = {f"Localization/{lang}.hjson": lang for lang in LOCALES}
+    version, loader, found = read_entries(path, "StarsAbove", names)
+    return version, loader, {names[k]: locale(v) for k, v in found.items()}
+
+
+def check_package(path, version):
+    mod = "StarsAboveCNUltra"
+    key = "changelog.txt"
+    actual, _, found = read_entries(path, mod, {key})
+    require(actual == version, f"Expected {mod} v{version}, found v{actual}")
+    history = (ROOT / key).read_text("utf-8-sig")
+    headers = re.finditer(r"(?m)^v([0-9]+(?:\.[0-9]+)+) · ", history)
+    end = next((m.start() for m in headers if m[1] != version), len(history))
+    entry = history[:end].rstrip() + "\n"
+    require(entry.count(f"v{version} · ") == 2, "Expected the two current language headings")
+    require(len(entry.replace("\n", "\r\n").encode("utf-8-sig")) < 8000, "Change notes too long")
+    text = found[key].decode("utf-8-sig").replace("\r\n", "\n")
+    require(text == entry, "Package must contain only the current bilingual change notes")
+    print(f"Verified {mod} v{actual} and its embedded change notes.")
 
 
 def fingerprints(tables):
@@ -173,9 +195,19 @@ def validate_rich(en, zh, patch):
 
 def validate_metadata():
     # Also check fixed text displayed directly from the original mod's code.
-    code = (ROOT / "LiteralOverlay.cs").read_text("utf-8-sig").split("[] Sites", 1)[0]
+    overlay = (ROOT / "LiteralOverlay.cs").read_text("utf-8-sig")
+    code, sites = overlay.split("[] Sites", 1)
+    require(not any(key in overlay for key in ("original.Version", "source.Version", "ModuleVersionId")),
+            "Match the original UI method and literal independently of its release")
     pairs = re.findall(r'^\s*\["([^"\n]*)"\] = "([^"\n]*)",$', code, re.M)
     require(pairs and len(pairs) == len(set(key for key, _ in pairs)), "Check literal table structure")
+    site_table = sites.split("private static string Translate(", 1)[0]
+    expected = {key for key, _ in pairs}
+    bound = [re.findall(r'"([^"]+)"', block) for block in re.findall(r'new\[\] \{ (.*?) \}\)', site_table, re.S)]
+    require(bound and all(bound) and set().union(*map(set, bound)) == expected,
+            "Missing or unknown literal in site mapping")
+    require("Array.IndexOf(allowed, text)" in overlay and "if (FindLabel()) return false" in overlay,
+            "Require a scoped literal and a unique speaker label")
     for key, value in pairs:
         require(color_counts(key) == color_counts(value) and value.count("[c/") == len(COLOR.findall(value)),
                 f"Runtime color: {key}")
@@ -191,11 +223,20 @@ def validate_metadata():
     for key, value in {"modReferences": "StarsAbove", "translationMod": "true", "side": "Client",
                        "sortAfter": "StarsAbove"}.items():
         require(config.get(key) == value, f"Unexpected build option: {key}")
+    ignored = {part.strip() for part in config.get("buildIgnore", "").split(",")}
+    require("changelog.txt" not in ignored, "Include changelog.txt in the mod package")
+    version = "v" + config["version"] + " "
+    for name in ("changelog.txt", "description_workshop.txt", "docs/Workshop_EN.txt"):
+        text = (ROOT / name).read_text("utf-8-sig")
+        current = text.startswith(version) if name == "changelog.txt" else version in text
+        require(current, f"Stale release text: {name}")
+    return config["version"]
 
 
-
-def validate(en, zh, patch):
-    validate_metadata()
+def validate(en, zh, patch, package=None):
+    version = validate_metadata()
+    if package is not None:
+        check_package(package, version)
     validate_rich(en, zh, patch)
     for k, v in patch.items():
         require(k in en, f"Unknown or retired key: {k}")
@@ -219,6 +260,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("original", type=Path, help="Path to your installed StarsAbove.tmod")
     parser.add_argument("--patch", type=Path, default=PATCH, help="Optional alternate zh-Hans.hjson")
+    parser.add_argument("--package", type=Path, help="Also verify the built StarsAboveCNUltra.tmod")
     args = parser.parse_args()
     version, loader, tables = read_tmod(args.original)
     patch = locale(args.patch.read_bytes(), strict=True)
@@ -232,7 +274,7 @@ def main():
             for key in sorted(keys):
                 changed = True
                 print(lang, kind, key, "[overridden]" if key in patch else "")
-    validate(tables["en-US"], tables["zh-Hans"], patch)
+    validate(tables["en-US"], tables["zh-Hans"], patch, args.package)
     if changed:
         print("Upstream changed. Recheck the flagged keys before accepting a new baseline.")
         return 2
